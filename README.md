@@ -43,6 +43,11 @@ The four `.xdelta` files in [`patch/`](patch/) are against the Japanese
 Redump BIN images. Extract the matching CUE sheets and M3U from the same
 folder alongside the patched BIN files.
 
+For a single download, the [Releases](https://github.com/jadekitten/eurasia-express-murder-en/releases/latest)
+page includes `Eurasia_Express_Murder_EN_v1.0_Patch.zip` with all four
+patches, CUE sheets, the M3U and this README. (GitHub replaces spaces and
+parentheses in individually uploaded release asset names with dots.)
+
 ### Required source images
 
 | Disc | Source file | Size (bytes) | SHA-256 |
