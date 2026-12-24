@@ -138,7 +138,7 @@
 80012130|It was moved and used for something.
 80012150|Maybe it only looked ransacked.
 80012170|The killer stole something from it.
-80012188|Why was the trunk ransacked?
+80012188|Why was the suitcase ransacked?
 800121a8|Somebody else moved it.
 800121c4|It may be pure coincidence.
 800121e0|The killer moved it to avoid being seen.

@@ -55,7 +55,7 @@
 1|I really didn't send it.
 2|I'm not lying.
 #0059
-1|My room is really 105, but Mr. Usami is next door now, so I had them write it here.
+1|My room is really 105, but Mr. Usami is next door now, so I had them move me here.
 #0060
 1|There's nothing else.
 #0061
@@ -500,7 +500,7 @@
 2|Do you think Kyoko did it?
 3|Kyoko would never do a thing like that.
 #0408
-1|I don't know.
+1|No, nothing like that.
 #0409
 1|What?
 2|Do you suspect me?
@@ -581,9 +581,9 @@
 #0459
 1|No.
 #0460
-1|Hey, that's enough about the murder.
-2|Yeah!
-3|Talk about something else.
+1|Hey, let's stop talking...
+2|about the murder.
+3|Let's talk about something else.
 #0461
 1|Hey, why do you keep asking the same thing?
 2|I'm tired of this.
@@ -657,7 +657,7 @@
 #0512
 1|What are you doing?
 #0514
-1|It's nothing much, but did the other girls say anything about me?
+1|I don't really mind, but did the other girls say anything about me?
 #0515
 1|Nothing in particular.
 #0516
@@ -840,7 +840,7 @@
 #0634
 1|There is nothing else.
 #0635
-1|Um, if you have no more questions, I would like to get back to work.
+1|Um, if you don't mind, I would like to get back to work.
 #0636
 1|Yes.
 2|Normally, that shouldn't happen even if there's an electrical fault.

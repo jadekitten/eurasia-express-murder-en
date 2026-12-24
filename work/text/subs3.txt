@@ -38,7 +38,7 @@
 #0719
 1|Why would you ask about today?
 #0720
-1|We're closed on weekends and holidays.
+1|There's no school on weekends or holidays.
 #0721
 1|Oh, you mean that.
 #0722
@@ -277,7 +277,7 @@
 #0853
 1|What's the point of asking a thing like that?
 #0854
-1|From the top: 84, 56, 82.
+1|My measurements are none of your business.
 2|Is that enough?
 #0855
 1|If you ask me the same thing again, I'll lose my temper.
@@ -392,7 +392,7 @@
 2|All right.
 3|I'll ask Mr. Mabuchi, the attendant.
 #0914
-1|80, 58, 84.
+1|My measurements? I'm not telling you that.
 #0915
 1|Does that have anything to do with the investigation?
 #0924

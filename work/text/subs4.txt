@@ -285,7 +285,7 @@
 #3_OFF03_01
 1|You'll never get anyone to talk that way.
 #3_OFF03_02
-1|Haruka just wants to ignore you.
+1|Haruka... // I don't want to deal with this.
 #3_OFF04_01
 1|Um, please ask me something.
 #3_OFF04_02

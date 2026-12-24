@@ -386,7 +386,7 @@
 6|Hm.
 7|True, there's no motive.
 8|Maybe Mr. Usami was drunk, was told off, and it turned into a fight?
-9|Mr. Mabuchi doesn't look like he has that short a temper.
+9|Mr. Mabuchi doesn't strike me as that short-tempered.
 10|But what if there's something we don't know about?
 11|I get it. The detective knows Mr. Mabuchi's secret!
 12|Do you know something?
@@ -633,7 +633,7 @@
 1|Hmm, I see...
 #1099
 1|Hm?
-2|Isn't that wrong?
+2|That's not right, is it?
 #1100
 1|Hm?
 2|Is that so?

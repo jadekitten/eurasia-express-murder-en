@@ -14,7 +14,7 @@ must supply your own legally obtained Japanese discs.
 - **In-game executable text** — menus, prompts, investigation questions,
   system messages, and other strings, compiled with the custom timed-subtitle
   engine in `work/src/eng.c`.
-- **Subtitles** — 1,882 timed English subtitle cues across the four discs,
+- **Subtitles** — 1,883 timed English subtitle cues across the four discs,
   covering dialogue and spoken responses. The original Japanese video and
   audio are untouched.
 - **Notebook** — all 40 notebook pages redrawn in English from
@@ -33,9 +33,14 @@ must supply your own legally obtained Japanese discs.
 - Subtitles were produced from a computer transcription of the speech; other
   lines may contain unintended mistakes.
 - Some staff-credit names are best guesses at the reading.
-- The student measurement answers in clips **0854** and **0914**, and the
-  corresponding notebook entries for **Mayumi** and **Tsubasa**, follow the
-  numbers given in the Japanese original.
+
+## Changes in v1.1
+
+The Japanese was re-checked against the English for all 947 clips and the
+on-screen text. Corrected: the subtitles in clips 0059, 0408, 0460, 0514,
+0635, 0720, 1099, 1266 and 3_OFF03_02, one investigation question, Ms.
+Yoshikawa's résumé, and a few other small wording changes. The wording of
+0059, 0408 and 3_OFF03_02 is a best reading of unclear speech.
 
 ## Applying the patches
 
@@ -44,7 +49,7 @@ Redump BIN images. Extract the matching CUE sheets and M3U from the same
 folder alongside the patched BIN files.
 
 For a single download, the [Releases](https://github.com/jadekitten/eurasia-express-murder-en/releases/latest)
-page includes `Eurasia_Express_Murder_EN_v1.0_Patch.zip` with all four
+page includes `Eurasia_Express_Murder_EN_v1.1_Patch.zip` with all four
 patches, CUE sheets, the M3U and this README. (GitHub replaces spaces and
 parentheses in individually uploaded release asset names with dots.)
 
@@ -61,10 +66,10 @@ parentheses in individually uploaded release asset names with dots.)
 
 | Disc | Output file | Size (bytes) | SHA-256 |
 |---|---|---|---:|
-| 1 | `Eurasia Express Murder (English) (Disc 1).bin` | 748,305,264 | `9fce2606a9ce269eecc60eec4d80c138c6821b6c5ff92c5316c44c582673c8a9` |
-| 2 | `Eurasia Express Murder (English) (Disc 2).bin` | 694,399,776 | `d70952f49304eaccf7372463bb6fea7ef7362b0b872c8c479604f59855d4bfb5` |
-| 3 | `Eurasia Express Murder (English) (Disc 3).bin` | 738,692,640 | `a0f14c14f027a1def21d97d9119407ef007f653a2e77b20b79d72309e2a65d95` |
-| 4 | `Eurasia Express Murder (English) (Disc 4).bin` | 718,957,008 | `b15b590866487728b4bbfffc7894e9807c46e69484039030bde402f85d91984a` |
+| 1 | `Eurasia Express Murder (English) (Disc 1).bin` | 748,305,264 | `2a65b28bf4924a075e19c340f2bb8c9939c659aeac19419f54a3fa7c0507246b` |
+| 2 | `Eurasia Express Murder (English) (Disc 2).bin` | 694,399,776 | `dc99e30d2b544894f61574194bcb80bc1f82d3214da3d65d902770f21befbd85` |
+| 3 | `Eurasia Express Murder (English) (Disc 3).bin` | 738,692,640 | `f73c588f78b28a3fe8883ee0c7d6294b007845997da6398beb36de2eefca77b8` |
+| 4 | `Eurasia Express Murder (English) (Disc 4).bin` | 718,957,008 | `0514916dbf3c95054a9ecf38e6438095cf9a2a6c8ba1fdef4fe56ccfd9ef0ce1` |
 
 Run `xdelta3` from a terminal in the folder containing the source BIN files:
 
@@ -76,7 +81,8 @@ xdelta3 -d -s "Eurasia Express Satsujin Jiken (Japan) (Disc 1).bin" \
 
 Repeat for discs 2–4. You can also use [Delta Patcher](https://github.com/marco-calautti/DeltaPatcher)
 or another VCDIFF/xdelta3-compatible patcher. The patches were generated and
-verified with xdelta3 3.3.0.
+verified with xdelta3 3.1.0. Always apply them to the original Japanese
+discs, not to discs already patched with an earlier version.
 
 Copy the matching `.cue` files and `Eurasia Express Murder (English).m3u` from
 `patch/` next to the patched BIN files, then load the M3U in a multi-disc-aware
@@ -113,7 +119,7 @@ Then run the builders from the repository root:
 ```sh
 python work/tools/extract.py
 python work/tools/mkjinm.py
-python work/tools/mkirir.py
+python work/tools/mkrir.py
 python work/tools/mksiori.py
 python work/tools/mkmisc.py
 python work/tools/mksm.py
