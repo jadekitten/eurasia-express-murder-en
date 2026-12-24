@@ -1,0 +1,535 @@
+#0707
+1|If you need something, please come over here.
+#0708
+1|Hm?
+2|Me, of course.
+3|I'm in charge of the chemistry room.
+#0709
+1|Oh, you mean who's on duty.
+2|It changes every day.
+3|I can remember about the past week...
+4|Which day?
+#0710
+1|I said, which day?
+#0711
+1|I told you, it was Mayumi Yamaji.
+#0712
+1|Ah, I locked up that day.
+2|I'd had a meeting with Dr. Ibuki about the school trip.
+3|I remember it well.
+4|No mistake.
+#0713
+1|I told you, it was me.
+#0714
+1|Tuesday?
+2|That's the day the lock was changed.
+3|The locksmith from Sakuragicho locked up.
+#0715
+1|I told you, it was the locksmith.
+#0716
+1|Er, on duty that day was... let me think... Yes, Yamaji.
+2|Mayumi Yamaji.
+#0717
+1|Thursday?
+2|That was yesterday!
+3|We were all in Shanghai.
+#0718
+1|How should I know that?
+#0719
+1|Why would you ask about today?
+#0720
+1|We're closed on weekends and holidays.
+#0721
+1|Oh, you mean that.
+#0722
+1|I used to go out with Mr. Usami.
+2|Until last fall.
+#0728
+1|I didn't kill Mr. Usami.
+#0729
+1|Isn't that enough?
+2|I don't like thinking back on it.
+#0730
+1|After Mayumi, Mr. Usami was going out with a different girl, you know.
+2|Guess who?
+#0731
+1|Don't ask me.
+2|Why not ask Kyoko?
+#0732
+1|You're no fun.
+2|See you, then.
+#0733
+1|Kyoko...
+#0737
+1|I don't think Mayumi's that simple a person.
+#0738
+1|Um, what do you think the killer's motive was?
+#0739
+1|It wasn't for money, and it's hard to believe it was an accident. // So maybe someone just snapped and killed him, or held a grudge... What else could there be?
+#0740
+1|I think I understand how the killer felt.
+#0741
+1|Yes, we were going out.
+#0742
+1|The man I was seeing was murdered, but I can't cry.
+2|I guess we weren't really in love.
+3|I wonder if Mayumi would be mad to hear that.
+#0748
+1|To tell the truth, Mr. Usami had fallen for someone else.
+#0749
+1|You want her name?
+2|I don't want to say.
+#0750
+1|I don't want to talk about it anymore.
+#0751
+1|I'm not so sure now.
+#0752
+1|I wished he would just disappear.
+2|Did you ask Kyoko the same thing?
+#0753
+1|What? Then did Kyoko tell you who Mr. Usami was after next?
+#0754
+1|I see.
+#0755
+1|Really?
+2|That's just like Kyoko.
+3|Always putting others before herself.
+4|If the investigation needs it, I'll tell you.
+5|The one Mr. Usami had his eye on was Sanae.
+#0756
+1|Sorry to keep you waiting.
+2|This fax has just arrived.
+3|I'll return to the crew room now.
+4|Detective, make sure you put it safely in your pocket.
+#1370
+1|Detective...
+#1384
+0.0 1.2|Detective...
+7.2 10.0|Good work.
+#1386
+0.0 1.5|Detective...
+6.6 10.0|Good work.
+#1388
+0.0 1.3|Detective...
+5.6 9.0|Good work.
+#1390
+0.0 1.1|Detective...
+5.5 8.7|Good work.
+#1369
+8.4 11.7|Um, on behalf of the class, I'd like to thank you.
+11.8 13.8|Thank you very much.
+14.0 14.8|Good job.
+2|I'll make an album of the photos from this trip and send it to you.
+3|So much happened all at once... But I think I'll be all right.
+5|Thank you.
+6|Detective!
+7|This is for you.
+8|See you!
+9|Thank you for everything.
+10|You know what?
+11|I think Mayumi's taken a liking to you, Detective.
+12|Hey!
+13|Don't tell people that!
+14|Well, thanks.
+15|Take care.
+16|I'm truly glad I left this to you.
+17|Thank you from the bottom of my heart.
+18|You've got talent. I'll give you that.
+19|But let's both read another 300 mysteries or so and meet again.
+20|Allow me to say that I respect you for seeing the investigation through.
+21|I have a feeling I promised you something...
+22|but I've forgotten what it was.
+23|Detective.
+24|Good work.
+25|When you're back in Tokyo, say hello to your secretary Reiko for me, okay?
+26|Now, let me see you off.
+#0762
+1|Good luck.
+#0764
+1|Please come back later.
+#0765
+1|Yes.
+#0767
+1|You can leave me for later.
+#0769
+1|Um, please collect your thoughts before you come.
+#0770
+1|It's about Haruka. She's not good at showing her feelings. // Isn't she giving you a hard time?
+2|She's a good person at heart, though.
+3|Oh, that has nothing to do with the case.
+#0771
+1|Nothing else in particular.
+#0772
+1|She's in the basketball club with me. She only started half a year ago, but she's getting better so fast.
+2|At practice she's so full of life, like a completely different person.
+#0773
+1|Does that have anything to do with the investigation?
+#0774
+1|I don't think that has anything to do with the investigation.
+#0775
+1|You sure like to talk, Detective.
+#0777
+1|This is boring.
+#0779
+1|I said no, stupid!
+#0780
+1|Did you see, Detective?
+2|Mr. Usami was wearing a really cute ring.
+3|I want one like that too.
+#0781
+1|Oh, I know! There was something that would look good on you, Detective.
+2|Oh, never mind.
+3|You know, Haruka's a terrible liar.
+4|When she lies, she touches her hair like this.
+5|So everyone can tell.
+#0782
+1|Ask me something more fun.
+#0783
+1|No way.
+#0785
+1|Please solve it soon.
+#0787
+1|Um, if there's nothing else, I'd like to think for a while.
+#0788
+1|Have you found anything out?
+#0790
+1|Um, if there's nothing else, I'd like to think for a while.
+#0792
+1|Please stop that.
+#0793
+1|No. More importantly, are the students cooperating with the investigation?
+2|I'm worried about Haruka.
+3|She has trouble being honest with herself... / Sometimes she tells lies.
+4|She does seem to be changing little by little, though.
+#0794
+1|Yes.
+#0802
+1|But she hardly ever opens up to others.
+#0803
+1|Nothing in particular right now.
+#0804
+1|Actually, I'm no longer sure if I really understand my students.
+2|Maybe I'm not cut out to be a teacher.
+#0805
+1|Do you think so?
+2|Thank you.
+#0806
+1|Oh, no...
+2|But I'll try a little harder.
+#0807
+1|From the top: 82, 58, 87.
+#0808
+1|I ate too much last night, so I may have put on a little weight.
+#0809
+1|Please leave it at that.
+#0810
+1|Yes.
+2|What is it?
+#0812
+1|I'm sorry.
+2|I don't know what I should say.
+#0818
+1|Please stop that.
+#0819
+1|I went to the lounge with Amiko and the others, and we had our photo taken.
+#0820
+1|Like I said, we were having our photo taken in the lounge.
+#0821
+1|I'm sorry.
+2|Please let that be enough.
+#0822
+1|In detail?
+2|All right.
+#0826
+1|You ask if there's anything, but I don't think there is.
+#0827
+1|He was a very kind teacher. He even sent me flowers for my birthday.
+#0828
+1|Actually, he once asked me out on a date.
+#0835
+1|Haruka seemed to dislike Mr. Usami.
+#0836
+1|He was a very good teacher to me.
+#0837
+1|Um, is that something I should tell you?
+#0838
+1|It's embarrassing, so I'd rather not say.
+#0842
+1|You should think before you come here.
+#0843
+1|What is it?
+#0845
+1|You should think before you come here.
+#0847
+1|Please come back later.
+#0848
+1|What more do you want me to say?
+#0849
+1|You ask if I noticed anything, but I didn't see a thing.
+#0850
+1|Anyway, Detective, are you any closer to solving the case?
+#0851
+1|Oh, good.
+2|I want to talk with Kyoko soon.
+#0852
+1|Oh, no. Hurry up and solve it!
+2|I want to talk with Kyoko.
+#0853
+1|What's the point of asking a thing like that?
+#0854
+1|From the top: 84, 56, 82.
+2|Is that enough?
+#0855
+1|If you ask me the same thing again, I'll lose my temper.
+#0856
+1|You again?
+#0858
+1|You're really annoying.
+#0860
+1|Not really.
+#0861
+1|I said no.
+#0863
+1|What's that supposed to mean?
+#0865
+1|Good luck.
+#0867
+1|You just came here to kill time, didn't you?
+2|No, no!
+#0868
+1|Did you find any clues?
+#0870
+1|Um, if there's nothing, please come later.
+#0872
+1|Please stop that.
+#0873
+1|Um... I regret what I did.
+2|I should have talked to someone from the start.
+3|And thinking it over, I realized that even though I'm the class representative, // I never really talked with anyone.
+#0874
+1|I'm sorry.
+2|I could only think of things about the class.
+#0875
+1|It's somehow hard to talk to Mayumi and Kyoko, // and Haruka always seems to be hiding the truth.
+2|And Chinatsu Morisawa only talks about accessories. / Sometimes I just want her to stop.
+#0876
+1|What?
+2|I don't really know.
+#0877
+1|I'm not sure.
+#0878
+1|I don't want to say.
+#0879
+1|Ask me properly, okay?
+#0881
+1|Ugh, stop dragging it out.
+#0883
+1|Okay, that's all!
+#0884
+1|Hey, Detective, want me to tell you something?
+#0885
+1|Mr. Nishikura's bag is stuffed full of detective novels.
+2|He strikes these cool poses, right?
+3|He thinks he's the hero of a novel.
+4|And did you notice he likes Dr. Ibuki?
+5|It's so obvious.
+#0886
+1|Dr. Ibuki came to our school when we were in the elementary division. She was really kind back then.
+2|But now she seems so businesslike and cold.
+3|Something must have happened.
+#0887
+1|Ms. Yoshikawa's brave, and a nice person.
+2|She's cute when she's angry.
+#0888
+1|About Haruka... She lies quite a lot.
+2|But she touches her hair, so you can tell right away.
+3|She's easy to read.
+#0889
+1|I've already told you everything.
+2|But I'll give you a photo.
+3|Here.
+#0890
+1|I've already told you everything.
+#0891
+1|Is that a hobby?
+2|Or your job?
+#0892
+1|I'm not telling, either way.
+#0893
+1|Then I won't tell you.
+#0894
+1|You can tell by looking, can't you?
+#0896
+1|Oh, shall we go?
+#0897
+1|Oh, shall we go?
+#0900
+1|What's the matter?
+2|We'll run out of time.
+#0901
+1|Oh, come on, have a seat.
+#0902
+1|Yes, what is it?
+#0904
+1|Detective, let's do something.
+#0905
+1|Say something, please.
+#0907
+1|Hey, I said stop it!
+#0908
+1|Hmm... About Ms. Yoshikawa's suitcase, couldn't she just be mistaken?
+#0909
+1|Anyway, I'm getting worried. Do you think you can solve this case?
+#0910
+1|Hmm, let me think about that.
+#0911
+1|That's my detective! I knew I could count on you.
+#0912
+1|What?
+2|If you don't solve it, I'll never hear the end of it either.
+#0913
+1|Oh, you want Reiko, your secretary in Tokyo, to fax it to us?
+2|All right.
+3|I'll ask Mr. Mabuchi, the attendant.
+#0914
+1|80, 58, 84.
+#0915
+1|Does that have anything to do with the investigation?
+#0924
+1|Thank you for your trouble.
+#0926
+1|Is something the matter?
+#0927
+1|If there's nothing else, please excuse me.
+#0928
+1|Thank you for your trouble.
+#0930
+1|Let's do this later.
+#0932
+1|As an attendant of this train, I feel responsible.
+2|This school trip should have been a happy memory for the students.
+#0933
+1|I would like to prepare drinks for everyone later.
+#0934
+1|I feel responsible for what happened.
+#0935
+3.5 6.0|Hmm, let me see...
+6.0 10.1|I believe my chest is 94.5 cm...
+10.1 12.7|my waist is 84 cm...
+12.7 19.0|and my hips, as I recall, are 95 cm.
+#0936
+1|Um, I have already told you that.
+#0938
+1|Good work.
+#0940
+1|Is something the matter?
+#0941
+1|Argh, this is so irritating!
+2|Please, don't get in my way.
+#0945
+1|You again?
+#0947
+1|If you don't need anything, make it later.
+#0949
+1|Nothing in particular, but... Hm?
+2|Did you send for the résumés of all the suspects?
+#0950
+1|Nothing in particular.
+2|Well, do your best, for what it's worth.
+#0951
+1|Hm?
+2|Good, then.
+3|Well, I think you'll find some clue in there.
+#0952
+1|What?
+2|You haven't done it yet?
+3|Hurry up and send for them.
+4|Questioning people comes after that.
+#0953
+1|What did you come here for, exactly?
+#0954
+1|At my last physical, I think it was... 117, 110, 115.
+2|You didn't ask Dr. Ibuki a thing like that, did you?
+#0955
+1|Give me a break already.
+#0956
+1|Is there something else?
+#0958
+1|If you have no questions, please go.
+2|Good day.
+#0964
+1|Human beings are sad creatures, aren't they?
+2|Excuse me.
+#0965
+1|Hey, what have you been doing all this time?
+2|If you're not serious about this, go home.
+#0966
+1|Did you get the photos of Mr. Usami from Amiko?
+2|One of them has been on my mind.
+#0967
+1|The one that shows his right hand.
+2|There was an untanned patch at the base of his ring finger.
+3|Did you work out what it was?
+#0968
+1|The one that shows his right hand.
+2|There was an untanned patch at the base of his ring finger. // It is almost certainly the mark of a ring.
+#0969
+1|If you have checked the photo, that will do.
+#0970
+1|I have already answered that question.
+#0971
+1|My measurements?
+2|Very well.
+3|93, 60, 90.
+#0972
+1|I have one request.
+2|Once the case is solved, please be sure to tell me / what those figures had to do with it.
+3|That is all.
+#0977
+1|I don't think there's anything left.
+#0982
+1|Hey, what are you doing there?
+#0983
+1|If you wish to talk, please come over here.
+#0984
+1|Not really.
+#0987
+1|That's right.
+2|I hate him.
+#0995
+1|It's written "little night," and read Sayo.
+2|It sounded so lonely, I never forgot that name.
+#0996
+1|You don't give up, do you?
+#0997
+1|Ask me as often as you like, it won't change.
+2|It's the truth.
+#0998
+1|Who's that?
+#0999
+1|I don't know.
+#1000
+1|I really don't know.
+#1001
+1|I don't know.
+#1002
+1|Sayo... No, I don't remember anyone by that name.
+#1003
+1|I don't think there's anyone like that in my class.
+#1004
+1|I'm sorry I can't help you.
+#1005
+1|Sayo?
+2|No, no one in my family or among my relatives has that name.
+#1006
+1|I told you, I don't know anything.
+#1007
+1|I don't know.
+2|Who's that?
+#1008
+1|I don't know anything.
+#1009
+1|I don't know.
+2|Really.
+#1010
+1|No, I've never heard of her.

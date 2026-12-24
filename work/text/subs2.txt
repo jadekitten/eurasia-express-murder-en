@@ -1,0 +1,955 @@
+#0031
+1|So this Room 105 will be our temporary office.
+2|Oh, no!
+3|We only have two hours, don't we?
+4|We have to start investigating right away.
+5|These are notes on the people here.
+6|I've put together a short profile of everyone.
+7|Keep them in your pocket.
+8|If we need more detailed information...
+9|we can have Reiko, your secretary in Tokyo, send it to us.
+10|I hear there's a fax machine in the crew room.
+11|Everyone's waiting in their rooms for you to come and question them.
+12|I'll always be by your side...
+13|writing down anything important in these case notes.
+14|When you want to see them, tell me where no one else is around.
+15|I'll follow you, then.
+16|I'm counting on you, Detective.
+#0035
+1|So this Room 105 will be our temporary office.
+2|Oh, no!
+3|We only have two and a half hours, don't we?
+4|We have to start investigating right away.
+5|These are notes on the people here.
+6|I've put together a short profile of everyone.
+7|Keep them in your pocket.
+8|If we need more detailed information, / Reiko, your secretary in Tokyo, can send it to us.
+9|I hear there's a fax machine in the crew room.
+10|Everyone's waiting in their rooms for you to come and question them.
+11|I'll always be by your side, writing down anything important in these case notes.
+12|When you want to see them, tell me where no one else is around.
+13|I'll follow you, then.
+14|I'm counting on you, Detective.
+#0042
+1|Nothing to say?
+#0043
+1|I'm sorry.
+2|Please come back later.
+#0045
+1|Oh, what is it?
+#0047
+1|Is something wrong with me?
+#0053
+1|I was in my room, and in the lounge too.
+#0054
+1|I'm sorry.
+2|I'm so confused, I can't remember very well.
+#0055
+1|I think I can talk properly once I've calmed down.
+#0056
+1|What?
+2|Does that have something to do with me?
+#0057
+1|No, I didn't send one.
+#0058
+1|I really didn't send it.
+2|I'm not lying.
+#0059
+1|My room is really 105, but Mr. Usami is next door now, so I had them write it here.
+#0060
+1|There's nothing else.
+#0061
+1|That room was noisy. I could hear people talking next door.
+#0062
+1|What do you want to talk about?
+#0064
+1|Nothing to say?
+#0070
+1|If you have nothing to say, go away.
+#0071
+1|Let's see, I was taking souvenir photos with Yukino, Amiko and Sanae. The four of us.
+#0072
+1|Okay, I'll tell you properly.
+#0080
+1|That's all.
+#0081
+1|Hey, why do you keep asking the same thing?
+2|I'm tired of this.
+#0082
+1|I don't know.
+#0083
+1|I told you, I don't know!
+#0084
+1|Nothing in particular.
+#0085
+1|Oh, I know.
+2|I'll show you something nice.
+3|This one I found in Motomachi.
+4|This one's from Chinatown.
+5|And then... You're not interested, Detective?
+6|You're no fun.
+#0086
+1|They're my treasures.
+#0088
+1|I'm counting on you.
+#0090
+1|Is something the matter?
+#0091
+1|Then could we do this another time?
+2|I have things to think over too.
+#0093
+1|Yes, what is it?
+#0095
+1|Aren't you going to ask me anything?
+#0101
+1|Please stop that.
+#0102
+1|Yes, you mean my alibi.
+#0109
+1|If only I'd looked harder for Mr. Usami then...
+2|Excuse me.
+#0110
+1|Once more?
+#0111
+1|All right, I'll say it again.
+#0112
+1|Yes.
+#0113
+1|A letter?
+2|No, I haven't sent one yet.
+#0114
+1|Tsubasa only transferred here in the second term, so I haven't yet.
+#0115
+1|I'm sorry.
+2|I'll send her one as soon as winter vacation starts.
+#0116
+1|I always write to everyone in my class during the summer and winter vacations.
+#0117
+1|Yes.
+2|It seems someone opened my suitcase.
+#0118
+1|If I remember anything else, I'll tell you.
+#0119
+1|Yes.
+2|Actually, I went to the luggage room after the murder.
+#0123
+1|Oh, this is what I wanted to get.
+2|It's the school trip guide.
+#0132
+1|Um, Sanae's had a terrible shock. // Could you come back later?
+#0133
+1|Um, I don't think she's up to it yet.
+2|Please come back later.
+#0134
+1|I'm sorry.
+2|Please wait a little longer before you talk to her.
+#0136
+1|No.
+#0138
+1|What are you doing?
+#0139
+1|If you don't want anything, please leave.
+#0141
+1|What is it?
+#0143
+1|Don't you have any questions?
+#0149
+1|I was in the lounge.
+2|I caught sight of Mr. Usami when I went to the lounge. / I don't know what he did after that.
+#0150
+1|Um, do you want to know if I had a chance to kill Mr. Usami?
+#0151
+1|What more do you want me to say?
+#0152
+1|When the train left, I was here.
+#0159
+1|Is that enough?
+#0160
+1|In that case, no.
+2|I never went to Room 106.
+3|I was on my own the whole time, so I guess no one can back me up.
+#0161
+1|I see.
+#0162
+1|To Kataoka?
+2|No, I never sent her any letter.
+#0163
+1|I told you, I didn't send one.
+#0164
+1|No.
+#0165
+1|Shouldn't you go and see the teachers instead?
+2|You can't rely on what students say, right?
+#0166
+1|What is it?
+#0168
+1|How rude.
+#0174
+1|I was in the lounge the whole time.
+2|Kyoko was there too.
+3|We looked at the view and chatted about this and that.
+4|That's all.
+#0175
+1|I told you, I was in the lounge the whole time.
+2|You don't give up, do you?
+#0176
+1|You're not very nice.
+2|If you think I'm lying, go ahead.
+#0177
+1|I've never written a letter.
+#0178
+1|I told you, I've never written a letter in my life.
+#0179
+1|Not really.
+#0180
+1|Nothing.
+#0184
+1|What's the matter?
+#0185
+1|Um, go see the others and come back later.
+#0189
+1|Um... Could you leave me for later?
+#0195
+1|Please stop that.
+#0196
+1|I was in the lounge.
+#0197
+1|Um, I have nothing more to say.
+#0198
+1|Oh, yes.
+2|I was with everyone else...
+#0208
+1|And then Sanae found Mr. Usami.
+#0209
+1|I told you, I was with everyone the whole time.
+2|I never saw Mr. Usami.
+#0210
+1|No, I don't know.
+#0211
+1|I don't know.
+#0212
+1|Nothing in particular.
+#0213
+1|Ask me anything.
+#0215
+1|You're weird.
+#0221
+1|Um, why don't you go see someone else?
+#0222
+1|I was taking souvenir photos with Yukino and the others.
+2|I looked at the view from the lounge, and when I wanted to go to the rear cars again, the door wouldn't open.
+#0223
+1|I told you, I was taking photos.
+#0224
+1|Is it that hard to believe me?
+#0225
+1|You want details? I'm not that bright, so I don't know.
+2|Oh, I know.
+3|I've got photos, so I'll show you.
+4|My camera's digital, you know.
+5|Here.
+6|Look at them when you're alone.
+#0226
+1|You want details? I'm not that bright, so I don't know.
+2|Oh, I know.
+3|I've got photos, so I'll show you.
+4|My camera's digital, you know.
+5|Here.
+6|Look at them when you're alone.
+#0227
+1|Huh?
+2|What are you talking about?
+3|I'm no good at writing.
+#0228
+1|Eww, you're weird.
+#0229
+1|I told you, I don't know what you mean!
+#0230
+1|Oh, that's right.
+2|Dr. Ibuki asked me to give you this.
+3|Here.
+4|Put it in your pocket, quick.
+#0231
+1|Oh, that's right.
+2|Dr. Ibuki asked me to give you this.
+3|Here.
+4|Put it away, quick.
+#0232
+1|Huh?
+2|You want more photos?
+3|Not so many at once.
+4|Later, okay?
+#0233
+1|You want more photos?
+2|Oh, all right.
+3|Here you are.
+#0235
+1|Oh, shall we go?
+#0236
+1|Oh, shall we go?
+#0239
+1|Is something wrong, Detective?
+#0240
+1|Oh, have a seat, Detective.
+#0241
+1|Yes, what is it?
+#0243
+1|What's the matter?
+#0244
+1|We'll run out of time, you know.
+#0250
+1|That's enough, please!
+#0251
+1|Come on, I was in the lounge with you the whole time!
+#0252
+1|I'm going to get mad, you know.
+#0253
+1|Let's see, before I met you...
+#0256
+1|And then I finally found you, Detective.
+#0257
+1|Huh?
+#0258
+1|Detective, are you all right?
+2|Why would I write a letter to myself?
+#0259
+1|Detective...
+#0260
+1|Cut it out!
+#0261
+1|Are you all right, Detective?
+2|You were out cold for thirty minutes!
+#0264
+1|Ask me anything.
+#0265
+1|Hmm, it bothers me that the murder weapon hasn't turned up.
+#0266
+1|I checked everyone's belongings, but nothing came up.
+#0267
+1|Nothing else in particular.
+#0268
+1|I told you, there's nothing so far.
+#0269
+1|Oh, you want Reiko, your secretary in Tokyo, to fax it to us?
+2|All right.
+3|I'll ask Mr. Mabuchi, the attendant.
+#0288
+1|Thank you for your trouble.
+#0290
+1|Is something the matter?
+#0291
+1|If there's nothing else, I have work to do.
+#0293
+1|Thank you for your trouble.
+#0295
+1|Would you rather do this later?
+#0301
+1|Yes. I'm normally in charge of the rear cars.
+#0307
+1|The rest is as you know.
+#0308
+1|I think I was either in the announcement room or walking through the rear cars.
+#0309
+1|Um, I have nothing further to tell you.
+#0310
+1|Um, what might this be about?
+#0311
+1|Um, I only met Miss Tsubasa for the first time today.
+#0312
+1|Let me see...
+2|I wonder why Mr. Usami was in Room 106.
+#0313
+1|That's all I know.
+#0314
+1|Oh, I do have this.
+2|It's the guidebook for this train.
+3|Please take it with you.
+#0316
+1|Good work.
+#0318
+1|Do you need something?
+#0319
+1|You're distracting me.
+2|Would you mind leaving?
+3|I'm trying to work out this case in my own way.
+#0323
+1|What?
+#0325
+1|If you don't need anything, make it later, would you?
+#0331
+1|What?
+2|What's this?
+3|Do you suspect me?
+#0332
+1|Let me see...
+#0338
+1|You were there too, so you remember.
+#0339
+1|I told you, I was in the lounge or in Room 101.
+#0340
+1|Oh, give me a break.
+#0341
+1|What?
+2|To Kataoka?
+3|Of course I didn't.
+4|I'm not Usami, you know.
+#0342
+1|If I say I didn't send one, I didn't send one.
+#0343
+1|No, I didn't mean anything by it.
+#0344
+1|Let me see...
+2|Oh, that's right.
+3|You may be thinking it was suicide, but he had nowhere near that much conscience.
+#0345
+1|No, nothing in particular.
+#0346
+1|I was just thinking about how Usami died, but there's nothing special.
+#0347
+1|Well, I was wondering what the murder weapon could have been.
+2|You asked Dr. Ibuki about it, didn't you?
+#0348
+1|Yes, what is it?
+#0350
+1|If you have nothing to ask, please go.
+2|Good day.
+#0356
+1|I understand how you feel, but I'll have to excuse myself now.
+#0357
+1|You're being rude, you know!
+2|If you don't mean to solve this case, get out.
+#0358
+1|That's awfully vague.
+2|I'm unable to answer questions like that.
+#0359
+1|I have already answered that question.
+#0360
+1|In detail? Well, very well.
+#0365
+1|That is all.
+#0366
+1|No, I did not send one.
+#0367
+1|When I need to tell the students something, I speak to them in person.
+#0368
+1|Yes.
+2|I would like to tell you about Mr. Usami's cause of death.
+#0373
+1|My findings are all written up in here.
+#0374
+1|For now, there is nothing else I can tell you.
+#0385
+1|What?
+2|You want to question me from over there?
+3|It's only polite to come over here and ask.
+#0387
+1|Excuse me, Detective... Upsy-daisy... // There should be knives in here, right?
+2|What are you doing, Kataoka?
+3|Just as I thought.
+4|Look, Detective!
+5|The paring knife that should be here is missing.
+6|A paring knife?
+7|It's a knife for peeling fruit and such.
+8|A knife that size...
+9|would match Mr. Usami's wound.
+10|Then that's the murder weapon!
+11|Wait a minute.
+12|Come to think of it, back then...
+13|I think one of the students was picking up a knife.
+14|Who was it...?
+15|Let's go, Detective.
+#0388
+1|Hmm, I just can't remember.
+2|Could you come back later?
+#0389
+1|I told you, I can't remember.
+2|Anyway, have you finished questioning everyone?
+3|That's the ABC of investigating.
+4|Just come back later.
+#0390
+1|Hmm...
+2|It's on the tip of my tongue... Oh, I've got it!
+#0393
+1|I told you, it was Kyoko Tamiya.
+#0394
+1|Let's see, have we asked everyone what we need to ask?
+#0395
+1|Oh, but we can tell from the case notes, so we're fine.
+#0396
+1|A knife?
+2|Oh, now that you mention it...
+#0398
+1|I was right there, so I picked it up and put it back.
+#0399
+1|D-do you suspect me?
+2|I did put the knife back.
+3|Haruka was with me, so you can ask her.
+#0400
+1|I did put it back.
+#0401
+1|Yeah, she put it back.
+2|I saw her.
+#0402
+1|She put it back.
+2|Why do you talk as if only Kyoko's a suspect?
+#0406
+1|Chinatsu was acting kind of strange.
+2|I'm not sure, though.
+#0407
+1|I told you, she put it back.
+2|Do you think Kyoko did it?
+3|Kyoko would never do a thing like that.
+#0408
+1|I don't know.
+#0409
+1|What?
+2|Do you suspect me?
+3|If anyone's suspicious, it's Yukino.
+#0410
+1|Yukino's the suspicious one.
+#0411
+1|Yesterday, at the hotel in Shanghai, Yukino was fiddling with Tsubasa's bag.
+2|Suspicious, right?
+#0412
+1|Huh?
+2|Um, what do you mean?
+#0413
+1|I don't know what you're talking about.
+#0414
+1|I'm sorry.
+2|I sent the letter.
+#0427
+1|So I wrote Tsubasa a letter.
+#0428
+1|I feel bad for keeping it from you.
+2|I'm sorry.
+#1392
+1|We have now arrived at Hangzhou Station.
+2|Detective, we're here already.
+3|Too bad. And you were so eager, too.
+4|I'm sorry.
+#1394
+1|Detective, everyone's angry. No one will talk to us anymore.
+2|We've lost their trust.
+#0433
+1|Let's talk again.
+#0435
+1|What is it?
+#0436
+1|What is it?
+#0437
+1|Um, please collect your thoughts before you come.
+#0438
+1|I'll tell you what I can.
+#0440
+1|Um, if there's nothing, please come later.
+#0442
+1|It's nothing special, but how are Mayumi and the others doing?
+#0443
+1|I have nothing to say right now.
+#0444
+1|No, never mind.
+2|I'm sorry.
+#0445
+1|The chemistry room?
+2|For class, yes.
+3|And I go there when I'm on cleaning duty. Other than that...
+#0446
+1|I'm sorry, I don't quite understand the question.
+#0447
+1|I don't much like the feel of that place.
+#0448
+1|I'm not sure.
+#0449
+1|I can't explain it well.
+2|I'm sorry.
+#0450
+1|How can I put it? The way you see people changes from day to day, doesn't it?
+#0451
+1|157 cm, 40 kg.
+#0452
+1|157 cm, 40 kg. I already told you.
+#0453
+1|Does that have anything to do with the investigation?
+#0454
+1|What do you want to talk about now?
+#0456
+1|Oh, this is so boring.
+#0458
+1|I said no!
+2|Stupid!
+#0459
+1|No.
+#0460
+1|Hey, that's enough about the murder.
+2|Yeah!
+3|Talk about something else.
+#0461
+1|Hey, why do you keep asking the same thing?
+2|I'm tired of this.
+#0462
+1|Huh?
+2|What are you talking about?
+#0463
+1|Just hearing about chemistry or physics gives me a headache.
+#0464
+1|Hey, why do you keep asking the same thing?
+2|You're giving me a headache.
+#0465
+1|Let's see... He was pretty popular.
+#0469
+1|In that sense, some girls hated Mr. Usami, too.
+#0470
+1|No one in particular, though.
+#0471
+1|Um, 157 cm.
+2|My weight, too? 41 kg.
+#0472
+1|157 cm, 41 kg.
+#0474
+1|I'm sorry I can't be of more help.
+#0476
+1|Is the investigation making progress?
+#0477
+1|If you have nothing to ask, please come back later.
+#0478
+1|Yes, what is it?
+#0480
+1|Aren't you going to ask me anything?
+#0482
+1|Please stop that.
+#0483
+1|Yes...
+2|Is there really a direct link between someone going through my suitcase and Mr. Usami's death?
+#0484
+1|I'm sorry.
+2|Please let me take my time and think.
+#0485
+1|In any case, none of the students here would ever do such a thing.
+#0486
+1|Pardon?
+2|The one at the academy?
+3|No.
+#0487
+1|I was only transferred here this year. / I don't even know yet where the chemistry room is.
+#0488
+1|I've never been there.
+#0489
+1|Yes, I believe he was a very dedicated educator.
+#0490
+1|I believe he was the adviser for the tennis club and the ski club.
+#0491
+1|Mr. Usami's great-grandmother was the founder of our academy. // His family has devoted itself to education for generations.
+#0492
+1|Yes.
+2|167 cm, 48 kg.
+#0493
+1|I haven't checked lately, so I don't know if that's accurate.
+#0494
+1|Please don't ask any more than that.
+#0504
+1|Um, I don't think she's up to it yet.
+2|Please come back later.
+#0509
+1|If you don't want anything, please leave.
+#0510
+1|Yes.
+#0512
+1|What are you doing?
+#0514
+1|It's nothing much, but did the other girls say anything about me?
+#0515
+1|Nothing in particular.
+#0516
+1|Like Kyoko, for example.
+#0517
+1|The chemistry room? At school?
+2|What does that have to do with the murder?
+#0518
+1|Anyone goes there if they have chemistry class.
+#0519
+1|What more do you want me to say?
+#0520
+1|He taught gym.
+#0521
+1|I told you, he taught gym.
+#0522
+1|I'm 154 cm. What about it?
+#0523
+1|Is that really important?
+#0524
+1|Is there something else?
+#0526
+1|You don't need anything, right?
+#0532
+1|Not really.
+#0533
+1|Nothing at all.
+#0534
+1|You're not very nice.
+2|If you think I'm lying, go ahead.
+#0535
+1|What's that supposed to mean?
+#0536
+1|You're not making sense.
+#0537
+1|I don't really know.
+#0538
+1|I've never thought about it.
+#0539
+1|158 cm.
+#0541
+1|See you.
+#0543
+1|What, what? What is it?
+#0544
+1|Why don't you go around and come back later?
+#0547
+1|You can leave me for later.
+#0549
+1|Please stop that.
+#0550
+1|Yes.
+#0553
+1|I'm not so sure anymore.
+#0554
+1|Oh, but I'm not saying I suspect Chinatsu.
+#0555
+1|I have nothing more to say.
+#0556
+1|I only heard a voice.
+#0557
+1|So I don't know who it was.
+2|Oh, but they locked the door when they left, so they must have returned the key to the teacher in charge.
+#0558
+1|Mr. Nishikura is in charge of the chemistry room.
+2|Why don't you ask him who returned the key?
+#0559
+1|He was a kind teacher.
+#0560
+1|I neither liked him nor disliked him.
+#0561
+1|My height and weight?
+2|165 cm, 46 kg.
+#0562
+1|You want details, but...
+#0563
+1|Ask me, quick!
+2|Ask me anything.
+#0565
+1|Oh, this is boring.
+#0567
+1|Okay, that's all.
+#0568
+1|You know what? In Shanghai yesterday, I met a man who looked just like my dad.
+#0569
+1|So we had our picture taken together, and I gave him a copy.
+2|I'll give you one too, Detective.
+3|Here you are.
+#0570
+1|Huh?
+2|You want more photos?
+3|Your pockets are full!
+4|No.
+5|Later, okay?
+#0571
+1|You want more photos?
+2|Oh, all right.
+3|Here you are.
+#0572
+1|What?
+2|Have you ever been to our school, Detective?
+#0573
+1|If you need to see the chemistry room, I could ask Mr. Nishikura for the key.
+#0574
+1|Come and visit sometime.
+2|I'll give you the grand tour.
+#0575
+1|What should I do...
+2|Should I tell you?
+#0576
+1|Mr. Usami and Mayumi were lovey-dovey, you know.
+#0577
+1|He was a fast worker, it seems.
+#0578
+1|You're asking me that?
+#0579
+1|156 cm.
+#0580
+1|My weight's a secret.
+#0582
+1|Oh, wait a second, please.
+#0583
+1|Oh, shall we go?
+#0586
+1|What's the matter, Detective?
+#0587
+1|Oh, have a seat.
+#0588
+1|Yes, what is it?
+#0590
+1|Say something, please.
+#0591
+1|We'll run out of time, you know.
+#0597
+1|Now, let's get on with the investigation.
+#0598
+1|About what Kyoko said... Why did she say it was noisy next door?
+#0599
+1|Hmm, I'll think about it some more.
+#0600
+1|I mean, Haruka and Sanae in Room 106 aren't the type to make noise, // and Amiko and Yukino from Room 104 were out the whole time, right?
+#0601
+1|Oh, you want Reiko, your secretary in Tokyo, to fax it to us?
+2|All right.
+3|I'll ask Mr. Mabuchi, the attendant.
+#0602
+1|Detective, you know I'd never say "I'll kill you."
+#0603
+1|Detective, I really will get mad.
+#0604
+1|I really will get mad!
+#0605
+1|Cut it out!
+#0606
+1|Are you all right, Detective?
+2|You were out cold for thirty minutes!
+#0607
+1|Yeah... I thought he was a cheerful, nice teacher, but...
+#0608
+1|I'm not sure anymore.
+#0609
+1|159 cm and 45 kg.
+#0610
+1|I'll write it in the notes.
+#0611
+1|Don't you dare ask for my measurements.
+#0621
+1|Thank you for your trouble.
+#0623
+1|Is something the matter?
+#0624
+1|If there's nothing else, I'll get back to my work.
+#0625
+1|Thank you for your trouble.
+#0627
+1|Shall we do this later?
+#0633
+1|Let me see...
+2|It's puzzling that the connecting door won't open.
+#0634
+1|There is nothing else.
+#0635
+1|Um, if you have no more questions, I would like to get back to work.
+#0636
+1|Yes.
+2|Normally, that shouldn't happen even if there's an electrical fault.
+#0637
+1|If you mean the chemistry room at the school, I don't believe I was ever there.
+#0638
+1|Well, I think it would be best to ask the teachers about that.
+#0639
+1|Let me see...
+2|As a teacher entrusted with students, / I felt he should have been more thoughtful.
+#0640
+1|Actually...
+#0644
+1|I was thrown out.
+#0645
+1|Nothing else in particular, except that he taught at Reimei Girls' Academy.
+#0646
+1|I am 175 cm tall.
+2|As for my weight, I recall it was 61 kg at the end of last month.
+#0647
+1|Um, I have already told you that.
+#0649
+1|Good work.
+#0651
+1|Do you need something?
+#0652
+1|You, is it all right to take things so easy?
+2|We'll be at the station soon.
+#0656
+1|What is it this time?
+#0658
+1|If you don't need anything, make it later, would you?
+#0664
+1|Hmm.
+2|Hm.
+3|By the way, have you sent for the résumés of all the suspects yet?
+#0665
+1|I've given you a hint. The rest is your job.
+#0666
+1|Oh, is that so?
+2|But did you read them properly?
+3|There might just be a clue hidden in there.
+#0667
+1|Come now, you need them to check for differences with what people told you.
+2|It's that sort of steady work that leads you to the killer.
+#0668
+1|Of course.
+2|I teach chemistry, after all.
+#0669
+1|I told you, I go there every day except on my days off.
+2|I like the feel of the place.
+#0670
+1|Give me a break already.
+#0671
+1|Ah, he was scum. Scum.
+2|Not just as a teacher. He was the lowest kind of human being.
+#0672
+1|If I say he was scum, he was scum.
+#0673
+1|I mean he was the type who'd make a move on any young girl, even his own students.
+#0674
+1|What?
+2|My height?
+3|180 cm.
+4|My weight?
+5|99 kg.
+#0675
+1|I just told you.
+2|180 cm, 99 kg.
+#0676
+1|All right, it's really 100 kg.
+2|Satisfied now?
+#0677
+1|Is there something else?
+#0679
+1|If you have no questions, I will go on with my reading.
+#0685
+1|Please put that passion into the investigation instead.
+2|Good day.
+#0686
+1|Hey, what are you doing?
+2|Concentrate on your work.
+3|Honestly!
+#0687
+1|There is nothing in particular. / Would you like to ask about my medical bag?
+#0688
+1|There is nothing more.
+2|Please ask the others about the rest.
+#0689
+1|Rest assured.
+2|This bag is for house calls. There are no scalpels in it.
+#0690
+1|I see.
+2|Do excuse me.
+#0691
+1|No, I have never been to the school's chemistry room.
+#0692
+1|I am the school doctor, so I don't normally go anywhere but the infirmary.
+#0693
+1|I have already answered that question.
+#0694
+1|I had no personal dealings with Mr. Usami, so I have nothing to say.
+#0695
+1|I make it a rule not to be close to anyone at work.
+#0696
+1|Height and weight?
+2|Very well.
+3|170 cm, 52 kg.
+#0701
+1|Detective, I don't think there's anything more for us here.
+#0706
+1|I can't relax if you talk to me from over there.

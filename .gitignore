@@ -1,0 +1,14 @@
+# User-supplied original discs and extracted game data
+/*.bin
+/*.cue
+/English/
+/work/orig/
+/work/build/
+/work/shots/*
+!/work/shots/.gitkeep
+
+# Python/build detritus
+__pycache__/
+*.py[cod]
+*.tmp
+*.st

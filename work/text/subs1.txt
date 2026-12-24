@@ -1,0 +1,672 @@
+#0001
+1|Detective, it's me.
+2|Tsubasa Kataoka.
+3|I'm in Shanghai on our school trip, but I think something terrible is about to happen.
+4|Please help.
+5|Please come right away.
+17.4 19.8|Attention, passengers.
+20.0 28.6|The Eurasia Express for London Victoria / will be departing shortly.
+30.4 31.4|Tsubasa!
+33.0 34.0|What's the matter?
+34.0 36.2|We'll be leaving soon.
+36.8 38.6|What is it, Mr. Takeuchi?
+42.2 43.6|What did you say? Why?
+#0017
+1|What?
+2|You're letting someone like this investigate?
+3|It'll be fine.
+4|The Detective will find the killer for sure.
+5|You can't just ask us to trust a stranger, though...
+6|How did it go?
+7|Will that door open?
+8|Yes...
+9|I've been in touch with the rear cars, but it seems nothing can be done until we stop the train.
+10|The next station is Hangzhou, isn't it?
+11|How long will it take to get there?
+12|We are due to arrive in about two hours.
+13|I'm told the local police are waiting for us at Hangzhou.
+14|Then there's no need to let this stranger do as they please.
+15|Right, Dr. Ibuki?
+16|I think it's only proper that Ms. Yoshikawa decide.
+17|She is their homeroom teacher.
+18|Very well. I'd like to leave the investigation to this detective.
+19|Mr. Nishikura, please.
+20|Well... If you insist.
+21|You heard us.
+22|We're counting on you.
+23|Please find the killer quickly and put the girls' minds at ease.
+24|Thank you.
+#1070
+1|Mr. Mabuchi, may we come in?
+2|Yes, please do.
+3|Detective, take a look, please.
+#1075
+1|Oh, this monitor...
+3|Mr. Mabuchi, is this the monitor for the security camera you mentioned?
+4|Yes, that's right.
+5|It records the corridor the whole time, doesn't it?
+6|Maybe it caught the killer!
+7|Yes...
+8|But it's an endless tape, so that part should already have been erased.
+9|Huh?
+10|But this video has stopped.
+11|What?
+12|Go ahead, Detective.
+#1076
+1|That's Kyoko, isn't it?
+2|She went into Room 105.
+3|There's Mr. Mabuchi.
+4|He's heading for the lounge.
+5|That's Ms. Yoshikawa.
+6|She's going to the rear cars.
+7|Oh, that's me, on my way to look for you!
+8|Oh, it's Mr. Usami.
+9|So he did go to Room 106 by himself.
+10|Oh, Kyoko came out of the next room.
+11|That's Amiko and the others.
+12|Yukino, Sanae and Chinatsu are there too.
+13|Mr. Mabuchi again.
+14|That's Mr. Nishikura.
+15|There's no one in Room 102.
+16|Next, Room 103.
+17|That was Yuri Etoh just now, wasn't it?
+18|Room 104 is...
+19|That's Amiko and Yukino's room, so no one's there.
+20|Room 105...
+21|No one there either.
+22|Room 106...
+23-24|Oh, Mr. Mabuchi went in.
+25|That's Ms. Yoshikawa.
+26|She came back with Dr. Ibuki.
+27|Oh, it's Yuri Etoh.
+28|After this, Yuri stayed in the rear cars, didn't she?
+29|See, Mr. Mabuchi came out.
+30|Mr. Nishikura's leaving too. // Oh, Kyoko came back.
+31|That's Room 106 she's at, isn't it?
+32|Oh, but she doesn't go in.
+33|Was she worried about Haruka?
+34|Haruka went in.
+35|Huh?
+36|What happened?
+37|Oh! What's this? The camera moved!
+#1076R
+1|This is Kyoko.
+2|She went into Room 105.
+3|Mr. Mabuchi.
+4|He goes to the lounge.
+5|This is Ms. Yoshikawa.
+6|She goes to the rear cars.
+7|This one's me.
+8|After this, I find you in the lounge.
+9|And this is Mr. Usami.
+10|He doesn't go into Room 101...
+11|He goes into Room 106.
+12|Kyoko came out of the next room.
+13|This is Amiko and the others.
+14|Yukino, Sanae and Chinatsu are there too.
+15|Mr. Mabuchi came by again.
+16|Mr. Nishikura.
+17|Room 102...
+18|No one there.
+19|Room 103...
+20|That's Yuri Etoh.
+21|Room 104 is...
+22|Amiko and Yukino's room.
+23|Room 105. No one there.
+24|Mr. Mabuchi goes into Room 106.
+25|Ms. Yoshikawa came back with Dr. Ibuki.
+26|That's Yuri.
+27|After this, Yuri stays in the rear cars.
+28|Mr. Mabuchi came out.
+29|Mr. Nishikura leaves too.
+30|Kyoko came back.
+31|She stands outside Room 106...
+32|and turns back.
+33|Haruka went in.
+34|Room 106 is Haruka's room.
+35|This is where the camera moves.
+#1078
+1|Oh, it's back.
+3|Oh, that's Mayumi, isn't it?
+4|She went into Room 103.
+5|That's Haruka.
+6|Then Mr. Mabuchi.
+7|That's Amiko and Yukino.
+8|Oh, the door won't open anymore.
+9|That's Sanae.
+10|That one's Mayumi.
+11|Mr. Mabuchi.
+12|And me.
+#1078R
+1|The camera's back.
+2|This is Mayumi.
+3|She goes into Room 103.
+4|That's Haruka.
+5|Then Mr. Mabuchi.
+6|That's Amiko and Yukino.
+7|The door won't open.
+8|That's Sanae.
+9|That one's Mayumi.
+10|Mr. Mabuchi.
+11|And me.
+#1079
+1|I see...
+2|The tape jammed, so it stopped here.
+3|I'll be preparing drinks at the counter bar for a while, so please use this room as you like.
+4|Detective, did you learn anything from the video?
+5|Did it match what everyone told us?
+6|We will shortly be entering the city of Hangzhou.
+7|We expect to arrive at Hangzhou Station on schedule.
+8|We're almost at the next station.
+9|There's no time left for questioning.
+10|What shall we do?
+#1086
+1|Look!
+#1087
+1|What shall we do?
+#1088
+1|What? You know who did it, Detective?
+2|If I gather everyone, you'll have to explain it all, you know.
+#1092
+1|Yes, please do.
+2|I'm completely lost here.
+3|Then I'll ask the questions, and you give the answers, okay?
+#1095
+1|Hmmm...
+#1096
+1|Hm?
+#1097
+1|Hmm?
+#1119
+1|Detective, it's about time you told me.
+2|Who's the killer?
+#1121
+1|Hmm... I'm not sure of anything anymore.
+2|It's your fault, Detective.
+3|What are you going to do?
+#1123
+1|What?
+2|Oh, no!
+3|What's happened to you, Detective?
+4|How am I supposed to face everyone?
+#1165
+1|All right.
+2|If you want to see the case notes, just say so.
+3|Then I'll gather everyone in the lounge.
+4|Detective, I've brought everyone.
+5|The teachers have seen the security video in the crew room.
+6-7|What? There was a security camera?
+8|Yes. It shows the corridor at the time of the murder.
+9|Did you know?
+10|Was the killer on it?
+11|No. The camera moved partway through...
+12|and then it only showed the wall.
+13|But then...
+14|did Mr. Usami go to Room 106 by himself?
+15|Yes, that much was on it. No doubt about it.
+16|But why would Mr. Usami do that?
+17|Hey, Doihara.
+18|Yes?
+20|Room 106 is your room, isn't it?
+21|I don't think Sanae has anything to do with it.
+22|I'm sure Mr. Usami was drunk...
+23|and just got the wrong room.
+24|No, drunk or not...
+25|Then he went there on purpose, right?
+26|A teacher, in a student's room.
+27|Shouldn't you teachers work that out instead of asking us?
+28|Hm. Well, never mind that.
+29|Just tell us what you've found.
+30|Before we get to the main point, there's something I want to check.
+31|What?
+32|There seems to be one person here...
+33|whose statement doesn't match the security video.
+34|Who is it?
+35|Um...
+36|Detective, please.
+37|Who was it that gave false testimony?
+#1181
+1|The case notes, right?
+2|Here.
+#1182
+1|I'll hold on to them.
+#1183
+1|Detective, hurry.
+#1185
+1|Who was it that gave false testimony?
+#1186
+1|What?
+#1187
+1|Haruka?
+2|That's right. Haruka told us she was in the lounge the whole time.
+3|Sano, did you do it?
+4|No!
+5|When I went into the room, he was asleep.
+6|I got mad and walked right out.
+7|It made me feel sick, so I kept quiet about it.
+8|It's true.
+9|So Mr. Usami was still alive then.
+10|In that case, what matters is what came after.
+11|Someone moved the security camera.
+12|Right. That's our killer.
+13|The killer moved the camera so as not to be seen on it.
+14|Then the killer must be someone who knew the security camera was there.
+15|I've got it.
+16|The killer is this train's attendant!
+17|But... I was in the rear cars.
+19|That's right.
+20|If he'd come from the rear cars to move the camera...
+21|he would have been seen on the video.
+22|I see...
+23|Then it's the other side of the camera.
+24|Someone who was in the lounge is the killer.
+25|That would include you, Mr. Nishikura.
+26|No, I didn't do it!
+27|I most certainly did not!
+28|Please calm down. No one's accusing you.
+29|Then who is the killer?
+30|It wasn't me.
+31|Me neither.
+32|Um... Why not ask the detective?
+33|Yes.
+34|I think the detective already knows.
+35|Right?
+36|Who was it that moved the camera?
+#1195
+1|What's wrong?
+#1196
+1|Who was it?
+2|Who moved the camera?
+#1197
+1|What?
+#1198
+1|Chinatsu?
+2|What?
+3|I didn't move any camera.
+4|I don't even know where it is.
+5|Where is this security camera, anyway?
+#1200
+1|You don't know?
+#1201
+1|Where is this security camera, anyway?
+#1203
+1|What?
+#1204
+1|Oh! That's the photo I took.
+2|So the wall ornament was the camera...
+3|Chinatsu, is it true?
+4|If that's it, then yes, I moved it.
+5|Morisawa... Did you kill Mr. Usami?
+6|No!
+7|I only...
+#1209
+1|I thought that owl was so cute, and I only wanted to see it up close.
+2|But I couldn't reach, so I found something to stand on, and then I could.
+3|I really panicked.
+4|I'd be in trouble if anyone saw me.
+5|And I'd broken the owl, too...
+6|so I just picked it up and took it.
+7|Then I put the ornament back.
+8|I never noticed it was a camera.
+9|I put the suitcase back where it was, too.
+#1223
+1|I'll give the owl back.
+2|I didn't mean to steal it.
+3|I'm really sorry.
+4|So that's why the owl was missing.
+5|That explains the suitcase too.
+6|It's all right, Chinatsu.
+7|No one seems to be angry.
+8|So, all the while the camera was facing sideways...
+9|Chinatsu was standing right there.
+10|Which means no one on the lounge side could have gone into Room 106.
+11|Right. Chinatsu would have seen them.
+12|I see. It's the other way around!
+13|The killer is someone who wasn't on the lounge side.
+14|That leaves only two people: / Mr. Mabuchi and Haruka Sano.
+15|But Mr. Mabuchi was in the rear cars.
+16|And Haruka Sano left after she saw Mr. Usami asleep.
+17|In that case...
+18|Sano, was Usami really asleep?
+19|He was!
+20|He was even snoring.
+21|What about you, Kyoko?
+22|On the video, you went as far as the door of Room 106.
+23|Yes.
+24|But I couldn't tell what was going on inside.
+25|What?
+26|Hm?
+27|Kyoko...
+28|You didn't go in?
+29|No.
+30|Actually, I was in the next room...
+31|and I heard Mr. Usami's voice.
+32|You knew he was in Room 106?
+#1231
+4.2 5.0|Kyoko?
+10.6 11.4|What's the matter?
+23.1 27.4|You were acting so strangely then that I jumped to conclusions.
+2|And that knife...
+3|Everyone saw you with the knife, right?
+4|So if the knife was found...
+5|I thought they'd know you did it.
+6|I didn't stop to think what I was doing.
+7|Only that I had to get rid of the knife.
+8|But when I tried to go to the rear cars...
+9|I saw Mr. Mabuchi coming my way.
+#1260
+1|So that's where I got rid of the knife.
+2|This time it's the whole truth.
+3|You were trying to protect me...
+4|Silly you.
+5|W-wait a minute.
+6|You got rid of the knife? Where?
+7|In the gap by the connecting door.
+8|The gap?
+9|So that's why the door...
+10|Yes.
+11|It won't open because the knife is stuck in the gap.
+12|That fits with what Haruka told us.
+13|Usami was already dead by then.
+14|It seems the killer has been narrowed down.
+15|Please tell us the killer's name.
+16|Who killed Mr. Usami?
+#1263
+1|Well, who is it?
+#1264
+1|Who killed Mr. Usami?
+#1265
+1|What?
+#1266
+1|Pardon?
+2|I'm not sure I understand what you mean.
+3|Why would I have to kill Mr. Usami?
+4|Huh?
+5|I don't see any connection between Mr. Mabuchi and Mr. Usami, either.
+6|Hm.
+7|True, there's no motive.
+8|Maybe Mr. Usami was drunk, was told off, and it turned into a fight?
+9|Mr. Mabuchi doesn't look like he has that short a temper.
+10|But what if there's something we don't know about?
+11|I get it. The detective knows Mr. Mabuchi's secret!
+12|Do you know something?
+13|If you have anything that would make it clear to us, please show us.
+#1272
+1|Well, what is it?
+#1273
+1|If you have anything that would make it clear to us, please show us.
+#1274
+1|Hmm. This doesn't really tell us much about Mr. Mabuchi.
+2|Show us things in a better order, would you?
+#1275
+1|Is this Mr. Mabuchi's résumé?
+2|Would you read it for us?
+3|Yes.
+4|Ryohei Mabuchi.
+5|Born in 1948.
+6|1975, married Yoshie Chikamachi.
+7|1977, a daughter is born. // 1988, divorced.
+8|Is something the matter?
+#1279
+1|Huh?
+2|Who's this?
+3|Sayo Chikamachi...
+4|That's the girl who killed herself because of Usami.
+5|There you go again.
+7|1994... suicide?
+8|Sayo Chikamachi.
+9|Born in 1977.
+10|1993, entered Reimei Girls' Academy.
+11|I remember Sayo Chikamachi well.
+12|I hadn't been at the school long.
+13|It was when all of you were in sixth grade.
+14|She and I weren't so much student and school doctor...
+15|as close friends.
+16|Sayo took her own life with sleeping pills...
+17|in the winter of the following year.
+18|No one knew why she did it...
+19|but I heard a rumor.
+21|That the one who drove Sayo to it was the man she was seeing then...
+22|Mr. Usami.
+23|I am now certain that the rumor was true.
+24|So that's why you were so angry.
+25|Not really.
+#1285
+1|Hmm, I don't get it.
+2|This alone doesn't connect Usami and Mr. Mabuchi.
+3|Isn't there something else?
+4|Please.
+5|If you have anything else that shows how they're connected, please show us.
+#1290
+1|What's wrong?
+#1291
+1|Please.
+2|If you have anything else that shows how they're connected, please show us.
+#1292
+1|Ryohei Mabuchi. 1975, married Yoshie Chikamachi.
+2|Sayo Chikamachi. Mother: Yoshie.
+3|Ryohei Mabuchi. 1977, a daughter is born. 1988, divorced.
+4|Sayo Chikamachi. Born in 1977. / 1988, parents divorced.
+5|You're Sayo's father...
+6|So you had realized.
+7|You killed Mr. Usami.
+8|There's no doubt about it.
+9|Revenge on the man who drove his daughter to suicide.
+10|That's a solid motive.
+11|And he had every chance to do it.
+12|It all adds up.
+13|With all due respect...
+14|today was the first time...
+15|I ever laid eyes on Mr. Usami.
+16|How could I feel such murderous intent...
+17|toward someone I had never met?
+18|I see...
+19|Even if the man you hate is right in front of you, if you don't know it's him...
+20|you wouldn't do anything.
+21|But couldn't something have told him...
+22|that Mr. Usami was the man?
+23|You may be right.
+24|Something linked to Sayo, say.
+25|Detective, how did Mr. Mabuchi know that Mr. Usami was the man?
+26|If you have anything that would give us a clue, please show us.
+#1301
+1|What's wrong?
+#1302
+1|How did Mr. Mabuchi know that Mr. Usami was the man?
+2|If you have anything that would give us a clue, please show us.
+#1303
+1|Um, there's so much written here that I can't really tell.
+2|Is there anything else?
+#1305
+3|It is just as you surmised.
+4|I...
+5|I killed Mr. Usami.
+#1308
+1|On that day ten years ago, Sayo was eleven.
+2|It isn't that anything in particular happened between my wife and me.
+3|Neither of us could give way.
+4|Then or now, that is all I can say about it.
+5|But I did worry about Sayo.
+6|It was our first meeting in five years.
+7|Sayo had grown into a fine young woman.
+8|We had only a little time, but we talked about many things.
+9|"I've fallen in love for the first time," she told me.
+10|I still remember how happy she looked.
+11|She even showed me the matching rings...
+12|she'd had made for him.
+13|I heard that Sayo had taken her own life...
+14|a few months after that.
+15|Sayo had lived her life...
+16|far more richly than I had ever imagined.
+17|Her diary was filled mostly...
+18|with things that seemed trivial to me.
+19|But Sayo took every one of them...
+20|as part of the joy of being alive.
+21|The last entry was dated the day before her suicide.
+22|As I read it, I cried out in spite of myself.
+23|It was filled with despair over the man she had loved.
+24|He was a teacher at the academy Sayo attended.
+25|I wanted to know how this teacher, Usami, felt.
+26|I wanted to hear just one word from him.
+27|With only that in mind, I went to the academy...
+28|but he had already transferred, they said.
+29|They wouldn't even tell me where he was.
+30|Several years went by...
+31|and then came today.
+32|It was just a few hours ago.
+33|I will never forget the shock.
+34|I came face to face, on this very train...
+35|with Usami, the teacher I'd been searching for.
+36|When I saw his name on the passenger list...
+37|mostly I thought, "It can't be."
+38|But that ring made me certain.
+39|A rage that startled even me welled up from deep inside...
+40|and before I knew it, I had hidden the knife in my clothes.
+41|But at that point I was still calm.
+42|First, I'd hear him out.
+43|If he felt any remorse...
+44|I might be able to forgive him.
+45|That much is certain.
+46|"That's an unusual ring.
+47|You must treasure it."
+48|This? A girl I used to go out with gave it to me.
+49|I don't wear it because I like it.
+50|It just won't come off.
+51|I'm dying to get rid of it...
+52|but for some reason, it won't budge.
+53|What a clingy girl.
+54|There was no need to hear any more.
+55|Far from feeling remorse, he coldly trampled on Sayo's feelings.
+56|Strangely enough, the ring slipped off right away.
+57|"Sayo wants to come home to me."
+58|That's how it seemed to me.
+59|After that, I went to the announcement room...
+60|to finish the last guide announcement on time.
+61|You may not believe me...
+62|but at that point I meant to turn myself in.
+63|However...
+64|one unexpected thing after another happened.
+65|The connecting door wouldn't open.
+66|The knife was gone.
+67|And on top of that, someone had moved the security camera.
+68|I was confused.
+69|Little by little, my crime was being covered up.
+70|And then I thought...
+71|Could it be...
+72|that my dead Sayo is telling me to keep it hidden?
+73|If that was so...
+74|then I couldn't let myself be caught.
+#1362
+1|No... Whatever I say will only sound like an excuse.
+2|I did commit a crime.
+3|But I have no regrets.
+4|When I look at all of you...
+5|I'm reminded of Sayo.
+6|Ladies and gentlemen, we will shortly be arriving at Hangzhou Station.
+7|If you are leaving the train here, please prepare to disembark.
+8|It's over, isn't it?
+9|Ladies and gentlemen, we have now arrived at Hangzhou Station.
+#1368
+1|I was surprised when you brought out that photograph before the résumé.
+2|You knew everything already, didn't you?
+#1397
+1|Everyone, let's wait until we reach the next station and leave this to the police after all.
+2|All right, Tsubasa?
+3|I'm sorry.
+
+#0009
+14.0 17.4|I'm afraid we have no chocolate cake.
+22.5 24.8|You can't all come in at once like this!
+24.8 27.0|Do show a little restraint.
+29.5 31.0|Oh, you girls...
+4|Don't be so rude.
+5|Go back to your rooms, now.
+6|I can't take this anymore!
+9|All right, all right! Didn't I say not to all come in at once?
+10|What did we draw lots for?
+11|Okay, okay, take turns!
+12|Everyone but Class A, go back.
+13|Back, back, all of you!
+14|Go to your rooms, quickly.
+15|Go on, back you go.
+17|Hurry up!
+18|Oh, Mr. Usami!
+19|This won't do.
+20|Drinking in the middle of the day...
+21|Are you all right?
+22|Shouldn't you go back to your room?
+23|I'm sorry, Ms. Yoshikawa.
+24|I had a bit too much to drink.
+25|I'll go to my room and lie down.
+26|Are you sure you're all right?
+27|I'll go and ask Dr. Ibuki to bring you some medicine.
+28|Thanks.
+29|Excuse me, I'm a little drunk.
+30|Some water to my room, please.
+31|Certainly, sir.
+32|Detective, there you are!
+33|Thank goodness.
+34|I was so worried you wouldn't make it in time.
+35|Oh, that's right.
+36|It's this. Please read it.
+37|You know, I don't think it's just a prank.
+38|Tsubasa, have you seen Mr. Usami?
+39|Oh, we just passed him. Isn't he in his room?
+40|He's not there.
+41|Perhaps he's in the restroom in the rear cars.
+42|Ladies and gentlemen, please look ahead to your right.
+43|We will now introduce the famous sights and historic places...
+44|you can see from the windows of the Eurasia Express.
+45|As you all know, China is a country...
+46|with a proud history of 4,000 years.
+47|Everywhere you go, there are not only famous places...
+48|Detective!
+49|Detective!
+50|Something's going on out in the corridor.
+51|Let's go and see.
+52|What's happened?
+53|Mr. Mabuchi, this door won't open! / What's going on?
+54|Sanae!
+55|What's wrong?
+56|Detective... It's happened.
+#1098
+1|Hmm, I see...
+#1099
+1|Hm?
+2|Isn't that wrong?
+#1100
+1|Hm?
+2|Is that so?
+#1122
+1|Detective, no one's going to accept that.
+2|What are you going to do?
+#1126
+1|No, it's your fault, Detective.
+#1127
+1|You're the one to blame.
+#1128
+1|Why do you blame other people?
+#1129
+1|Are you going to keep this up until I cry?
+#1130
+1|I won't cry!
+#1131
+1|Stubborn!
+#1132
+1|You've got a hole in your sock, you know!
+#1133
+1|Blockhead!
+#1134
+1|You've got to be kidding.
+#1135
+1|Are you picking a fight?
+#1136
+1|Bring it on!
+#1137
+1|Cut it out!
+#1141
+1|It's all your fault, Detective.
+2|Even your secretary Reiko can't stand you, you know.
+#1304
+1|Um, I don't really understand.
+2|Isn't there anything else?

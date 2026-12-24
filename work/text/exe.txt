@@ -1,0 +1,236 @@
+8001051c|This is not the demo disc.
+80010540|Please insert the demo disc.
+80010564|This is not Disc 4.
+80010588|This is not Disc 3.
+800105ac|This is not Disc 2.
+800105d0|This is not Disc 1.
+800105f4|Please insert Disc 4.
+80010614|Please insert Disc 3.
+80010634|Please insert Disc 2.
+80010654|Please insert Disc 1.
+80010684|Movie Test (Disc 1)
+800106a4|Movie Test (Disc 2)
+800106c4|Movie Test (Disc 3)
+800106e4|Movie Test (Disc 4)
+80010704|Silent clips
+80010710|Clips with sound
+80010d7c|Sorry for the disturbance.
+80010d90|Please excuse me.
+80010da0|Sorry to have bothered you.
+80011078|Yes, please.
+80011088|I've changed my mind.
+800110a8|That's exactly right.
+800110b8|No, that's not what I meant...
+800110e4|Come back here!
+800110f8|Sorry, I was wrong!
+8001111c|Yes, I've sent for them.
+80011134|No, not yet.
+80011154|Yes, please tell me.
+8001116c|No, I have a pretty good idea.
+80011198|It's Monday.
+800111a4|It's Tuesday.
+800111b0|It's Wednesday.
+800111bc|It's Thursday.
+800111c8|It's Friday.
+800111d4|It's Saturday.
+800111e0|It's Sunday.
+8001125c|I don't know.
+8001126c|Is it Amiko?
+8001128c|Yes, I heard.
+800112a0|No, not yet.
+800112c0|Yes, she told me.
+800112d8|No, she wouldn't tell me.
+80011304|I don't think that's true.
+80011320|You may be right.
+80011344|Well, more or less.
+80011358|Not in the slightest, so far.
+8001137c|Please, do tell me.
+80011390|Not again...
+800113ac|It's my job.
+800113b8|It's my hobby.
+800113d0|Leave it to me.
+800113e4|Actually, well...
+8001142c|Could you say that again?
+800115d8|Look in my pocket
+800115ec|Look at the case notes
+8001160c|Play the security tape
+80011638|Gather everyone in the lounge.
+80011658|Let's talk before we gather everyone.
+80011678|I want to check the evidence again.
+800116ac|If you're worried, let's talk a bit.
+800116c4|Just leave it to me.
+80011700|It was Dr. Ibuki.
+80011718|It was Mr. Nishikura.
+80011730|It was Mr. Mabuchi.
+80011748|It was Mr. Usami.
+80011760|It was Tsubasa.
+80011778|It was Amiko.
+80011790|It was Yukino.
+800117a8|It was Haruka.
+800117c0|It was Mayumi.
+800117d8|It was Sanae.
+800117f0|It was Ms. Yoshikawa.
+80011808|It was Chinatsu.
+80011820|It was Kyoko.
+80011838|The killer is Dr. Ibuki.
+80011850|The killer is Mr. Nishikura.
+80011868|The killer is Mr. Mabuchi.
+80011880|The killer is Mr. Usami.
+80011898|The killer is Tsubasa.
+800118b0|The killer is Amiko.
+800118c8|The killer is Yukino.
+800118e0|The killer is Haruka.
+800118f8|The killer is Mayumi.
+80011910|The killer is Sanae.
+80011928|The killer is Ms. Yoshikawa.
+80011940|The killer is Chinatsu.
+80011958|The killer is Kyoko.
+80011970|Look in my pocket
+80011be8|No. It's your fault, Detective!
+80011c04|It's your fault, Tsubasa.
+80011c18|Tsubasa, I leave the rest to you.
+80011c38|Let's leave this one to the police.
+80011c50|I'm all mixed up now...
+80011c70|I'll reveal it in front of everyone.
+80011c88|Who is the killer?
+80011ca0|I'll be careful from now on.
+80011cb8|I'm just being cautious.
+80011cc8|My reasoning is perfect.
+80011ce0|Aren't you sure of your reasoning?
+80011cfc|It only works if everyone was in on it.
+80011d1c|Several people took part in the plan.
+80011d3c|There is only one killer.
+80011d54|Is there only one killer?
+80011d70|It's looking more like suicide.
+80011d8c|Someone had both motive and chance.
+80011dac|Nobody could have committed it.
+80011dcc|Is the killer here in this car?
+80011de8|I wish she'd taken one of me too.
+80011e00|They contained an important clue.
+80011e20|They helped a great deal.
+80011e34|Did Amiko's photos help?
+80011e54|They hardly match at all.
+80011e6c|One person's clearly doesn't match.
+80011e90|Do the video and testimony really match?
+80011eb4|The killer tried to seal off the car.
+80011ed4|Poor maintenance of the train.
+80011ee4|There was nowhere to dump it.
+80011efc|Why was the knife in the connecting door?
+80011f14|One person had a strong motive.
+80011f34|Several people had a motive.
+80011f50|Nobody had a motive.
+80011f70|Did anyone have a motive for the crime?
+80011f94|They were after Mr. Usami's fortune.
+80011fb4|A deep grudge against Mr. Usami.
+80011fd4|Mr. Usami had learned their secret.
+80011ff4|What was the killer's motive?
+80012004|It was a knife made of ice.
+80012020|Dr. Ibuki's bag is suspicious.
+8001203c|The paring knife is the weapon, right?
+80012064|It's tied to the killer's motive.
+80012080|They're slightly related.
+80012094|I don't think they're related.
+800120ac|Is Sayo's suicide tied to this case?
+800120cc|Very likely.
+800120e0|It could be someone else.
+800120fc|It can only have been the killer.
+80012114|Did the killer move the camera?
+80012130|It was moved and used for something.
+80012150|Maybe it only looked ransacked.
+80012170|The killer stole something from it.
+80012188|Why was the trunk ransacked?
+800121a8|Somebody else moved it.
+800121c4|It may be pure coincidence.
+800121e0|The killer moved it to avoid being seen.
+80012200|Why did the camera change direction?
+8001221c|The ornament has nothing to do with it.
+80012238|It broke when the camera was moved.
+80012254|It was broken before we departed.
+8001226c|Why was the wall ornament broken?
+8001228c|We'd have to ask the person in question.
+800122ac|They seem to be covering for someone.
+800122c8|The liar is the killer.
+800122e8|Why would someone lie?
+80012304|The camera moved, so I can't tell.
+80012324|Two people, as things stand.
+8001233c|Almost everyone had the chance.
+8001235c|Who had the chance to kill Mr. Usami?
+80012380|He went to see someone.
+80012394|He had some purpose there.
+800123a8|He was drunk and got the wrong room.
+800123c4|Why was Mr. Usami in Room 106?
+800123e8|They mostly match.
+80012400|One person's clearly doesn't match.
+80012420|They all match.
+80012434|Do the video and testimony match?
+80012454|Back
+80012474|Please tell me what you know.
+80012494|Is there anything you want to tell me?
+800124b4|What's the truth?
+800124d4|What do you mean?
+800124f4|Please try hard to remember.
+80012514|Please give me the details, if you can.
+80012534|Do you really not know?
+80012554|Is there anything else?
+80012574|Anything at all. Please talk to me.
+80012594|Please tell me a little more.
+800125b4|Get me the file on Sayo, please.
+800125d4|Please tell me about Sayo.
+800125f4|You hated Mr. Usami, didn't you?
+80012614|What are your measurements?
+80012634|You were dating Mr. Usami, weren't you?
+80012654|It was you in the chemistry room!
+80012674|Who locked the chemistry room?
+80012694|What are your height and weight?
+800126b4|What kind of man was Mr. Usami?
+800126d4|Was that you in the chemistry room?
+800126f4|What did you do at the Shanghai hotel?
+80012714|Are you hiding something?
+80012734|Did Kyoko return the knife?
+80012754|You picked up a knife, didn't you?
+80012774|Have you remembered about the knife?
+80012794|Please get me the files on everyone.
+800127b4|Have you noticed anything?
+800127d4|Did you send Tsubasa the letter?
+800127f4|What were you doing at the time?
+800128d4|There is no data.
+800128e8|Please insert a memory card.
+8001290c|Change discs?
+80012928|Save your progress up to here?
+80012944|Do not remove the memory card.
+80012968|Checking the memory card...
+80012988|The data is damaged.
+800129a0|The card is not formatted.
+800129bc|Are you sure you want to quit?
+800129d4|Nothing will be saved.
+800129e8|The card could not be formatted.
+80012a08|Formatting...
+80012a1c|Format the memory card?
+80012a34|The data could not be saved.
+80012a4c|Saving...
+80012a5c|There are no free blocks.
+80012a78|Overwrite this data?
+80012a90|Loading...
+80012aa0|No memory card is inserted.
+80012ac4|@5@Yes@46@No
+80012ad0|Change with left/right on the pad
+800a427c|Back
+800a4380|Answer
+800a43ec|Quit
+800a445c|Yes
+800a4464|No
+800a45cc|*Nishikura
+800a45d4|*Dr. Ibuki
+800a45dc|*Mabuchi
+800a45e4|*Mr. Usami
+800a45ec|*Sit down
+800a45f4|*Tsubasa
+800a45fc|*Yukino
+800a4604|*Amiko
+800a460c|*Mayumi
+800a4614|*Haruka
+800a461c|*Yoshikawa
+800a4624|*Sanae
+800a462c|*Kyoko
+800a4634|*Chinatsu
+800a4664|Yes

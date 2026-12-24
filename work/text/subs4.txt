@@ -1,0 +1,535 @@
+#1011
+1|I'm sorry, I don't know her.
+#1012
+1|What?
+2|How do you know about her?
+#1013
+1|I can tell you, but I might cry.
+#1020
+1|I'll give you a photo of Sayo.
+2|Here.
+#1021
+1|Think of Sayo once in a while, okay?
+#1022
+1|No, I don't know her.
+#1023
+1|I told you, I only just transferred here.
+#1025
+1|As far as the students are concerned, I think you had best ask the teachers.
+#1026
+1|As I said, please ask the teachers about the students.
+#1027
+1|I have nothing more to tell you.
+2|May I go back to work?
+#1028
+1|Sayo?
+2|No, I don't know her.
+#1029
+1|I told you, I don't know.
+2|You don't give up, do you?
+#1030
+1|How do you know about her?
+#1031
+1|Very well.
+2|I met Sayo Chikamachi five years ago.
+3|I had only just come to Reimei Girls' Academy, / and she was the first student to open up to me.
+#1032
+1|Sayo Chikamachi had just started high school. / She told me she lived alone with her mother.
+2|She was a very bright, excellent student. // Whenever I came to the school she'd visit me in the infirmary, and we talked about all kinds of things.
+3|She was in the art club, and each time she finished a piece she would bring it to show me.
+4|She often said she wanted to be a sculptor one day...
+5|with her eyes shining.
+6|But from the summer vacation on, she stopped coming to the infirmary altogether.
+7|I was a little lonely, but now and then I'd see her absorbed in her work...
+8|so I thought nothing of it.
+9|And then, the following year, on the day before winter vacation ended...
+10|without any warning, she took a large dose of sleeping pills...
+11|and ended her own life.
+12|As soon as we heard, the principal, her homeroom teacher Mr. Usami, and I...
+13|went to Sayo's home.
+14|No one knew the reason for her suicide.
+15|But later, when I heard that some students...
+16|were spreading rumors about Mr. Usami and Sayo...
+17|I realized how careless I had been.
+18|The academy seems to have settled it quietly...
+19|so as not to upset the students.
+20|But none of that mattered.
+21|The only thing that matters to me...
+22|is the fact that I couldn't protect her.
+23|That incident taught me just how powerless I am.
+#1051
+1|I don't suppose I'll ever be that close to the students again.
+#1052
+1|Oh, you want Reiko, your secretary in Tokyo, to fax it to us?
+2|All right.
+3|I'll add Sayo Chikamachi to the list, too.
+4|Then I'll ask Mr. Mabuchi, the attendant.
+#1053
+1|Yes, the material on Sayo Chikamachi, right?
+2|I'll ask Mr. Mabuchi again.
+#1054
+1|Yes. I just remembered... I think the wall ornament in the corridor is broken.
+#1055
+1|I'm the type who can't stand it when a picture frame is crooked.
+#1056
+1|Yes. It's a small thing, but I think an ornament in the corridor was broken.
+#1057
+1|But I might be mistaken.
+#1058
+1|Oh, now that you mention it, the wall ornament in the corridor looked different from when I first saw it.
+#1059
+1|No.
+2|I'm sorry.
+#1060
+1.5 2.8|So this is it...
+5.3 8.0|Oh! I've just been told...
+8.0 11.2|there's a bloody knife stuck in the works of that door.
+11.4 13.2|The paring knife from the counter?
+13.3 13.9|Yes.
+14.5 16.6|Detective, it's the murder weapon!
+17.2 18.4|Mr. Mabuchi...
+18.4 20.2|What happened to this?
+20.4 22.2|Oh? Well...
+22.3 24.2|I hadn't noticed.
+24.5 26.8|It's supposed to look like this.
+28.7 31.0|The owl's missing!
+31.0 32.5|And what's this?
+33.0 35.0|That is a security camera.
+35.0 36.2|A camera?
+37.8 40.0|Please excuse me a moment.
+42.5 45.2|Detective, shall we continue the investigation?
+#1067
+1|A fax has just arrived.
+2|Detective, here are the résumés Reiko sent.
+#1_OFF01_01
+1|Yes, go ahead.
+#1_OFF01_02
+1|Here.
+#1_OFF01_03
+1|Where are you looking, at a time like this?
+#1_OFF02A_01
+1|Did what we saw on the video match what everyone told us?
+#1_OFF02A_02
+1|Why was Mr. Usami in Room 106?
+#1_OFF02A_03
+1|Did anyone have a chance to kill Mr. Usami?
+#1_OFF02A_04
+1|Then someone must have lied, right?
+2|Why did they lie?
+#1_OFF02A_05
+1|Why was the wall ornament broken?
+#1_OFF02A_06
+1|Detective, I don't think you'll convince anyone unless you're more specific. // Are you sure of your reasoning?
+#1_OFF02B_01
+1|What does it mean that the camera suddenly turned?
+#1_OFF02B_02
+1|Why was Ms. Yoshikawa's suitcase ransacked?
+#1_OFF02B_03
+1|Um, was it really the killer who moved the camera?
+#1_OFF02B_04
+1|Does Sayo Chikamachi's suicide have something to do with this case?
+#1_OFF02B_05
+1|The weapon was the paring knife from the counter bar, right?
+#1_OFF02B_06
+1|What reason did the killer have for killing Mr. Usami?
+#1_OFF02B_07
+1|Did anyone have a motive for killing Mr. Usami?
+#1_OFF02C_01
+1|About the paring knife... How did it end up in the gap by the connecting door?
+#1_OFF02C_02
+1|Um, sorry to keep asking, but did what we saw on the video / match what everyone told us?
+#1_OFF02C_03
+1|By the way, were Amiko's photos any help?
+#1_OFF02C_04
+1|Um, is the killer really in this car?
+#1_OFF02C_05
+1|Can we be sure there's only one killer?
+#1_OFF04_01
+1|Are you really sure?
+#1_OFF04_02
+1|Detective, that clock's stopped.
+#2_OFF00_01
+1|Detective, you're stepping on my foot.
+#2_OFF00_02
+1|Here you are.
+#2_OFF00_03
+1|Okay.
+#2_OFF00_04
+1|Detective, please put anything you're given in your pocket.
+#2_OFF00_06
+1|I wonder where we are now.
+#2_OFF00_07
+1|I've been waiting for this!
+2|Yes?
+#2_OFF00_08
+1|Yes, I'll hold on to them.
+#2_OFF00_09
+1|Ow!
+2|I said, you're on my foot!
+#2_OFF00_10
+1|Ow, ow! How many times do I have to tell you?
+#2_OFF00_11
+1|Ouch! Come on...
+#2_OFF01_01
+1|Can't you collect your thoughts?
+#2_OFF01_02
+1|What are you doing?
+#2_OFF02_01
+1|Um, didn't you come here to ask questions?
+#2_OFF02_02
+1|Um, Sanae is in shock.
+2|Please give her a little more time.
+#2_OFF02_03
+1|Um, what are you doing?
+#2_OFF03_01
+1|Hey, what do you think you're doing?
+#2_OFF03_02
+1|Haruka, aren't you mad?
+2|I'm just ignoring it.
+#2_OFF04_01
+1|Please say something.
+#2_OFF04_02
+1|What are you looking at?
+#2_OFF05_01
+1|I think you'd better stop that.
+#2_OFF06_01
+1|Detective, what are you trying to do?
+#2_OFF06_02
+1|Why would you sit down?
+#2_OFF06_03
+1|We'll run out of time.
+#2_OFF06_04
+1|I don't think there's anything there.
+#2_OFF06_05
+1|I said, let's stop this.
+#2_OFF06_06
+1|Um, dead bodies don't talk, usually.
+#2_OFF06_07
+1|Please don't ask weird things.
+#2_OFF06_08
+1|You're scaring me. Please stop.
+#2_OFF07_01
+1|Um, is there something on my uniform?
+#2_OFF08_01
+1|Detective, I think we'd better come back later.
+#2_OFF08_02
+1|You won't find any evidence looking there.
+#2_OFF08_03
+1|Do you realize that you are wasting precious time?
+#2_OFF09_01
+1|Detective, let's go somewhere else.
+#2_OFF09_02
+1|We'll run out of time.
+#2_OFF11_01
+1|Detective, I think you made them angry.
+2|Let's come back later.
+#2_OFF11_02
+1|Uh-oh.
+2|Did you make them angry?
+3|Shall we come back later?
+#2_OFF11_03
+1|I wonder if they're still angry.
+#2_OFF11_04
+1|Something's strange.
+#2_OFF11_05
+1|I have a bad feeling about this.
+#2_OFF11_06
+1|Detective, that door won't open.
+#2_OFF11_07
+1|They told us it won't open, didn't they?
+#2_OFF11_08
+1|If it won't open, it won't open!
+#2_OFF12_01
+1|Detective, we'll run out of time.
+#2_OFF12_02
+1|Detective, let's go and hear what everyone has to say.
+#2_OFF12_03
+1|Let's move on, Detective.
+#2_OFF12_04
+1|Come on, Detective, let's go see someone else.
+#2_OFF12_05
+1|Detective, are you awake?
+#2_OFF12_06
+1|Detective, it's just a suitcase.
+#2_OFF12_07
+1|Detective, let's go and hear what everyone has to say.
+#2_OFF12_08
+1|What are you looking at, Detective?
+#2_OFF12_09
+1|Come on, let's go.
+#2_OFF99_01
+1|We arrive in Hangzhou at 1:00 PM.
+#2_OFF99_02
+1|I'm pretty sure we arrive in Hangzhou at 1:00 PM.
+#2_OFF99_03
+1|We only have about an hour and a half until Hangzhou.
+#2_OFF99_04
+1|We only have about an hour until Hangzhou.
+#2_OFF99_05
+1|We only have about thirty minutes left until Hangzhou.
+#2_OFF99_06
+1|Detective, if we don't hurry, we'll be at Hangzhou Station!
+#2_OFF99_07
+1|We still have plenty of time, Detective.
+#3_OFF01_01
+1|Do you suspect something?
+#3_OFF01_02
+1|I really don't like that, you know.
+#3_OFF02_01
+1|Um, is the investigation making progress?
+#3_OFF02_02
+1|Um, I don't think she's up to it yet.
+2|Please come back later.
+#3_OFF02_03
+1|What are you doing?
+#3_OFF03_01
+1|You'll never get anyone to talk that way.
+#3_OFF03_02
+1|Haruka just wants to ignore you.
+#3_OFF04_01
+1|Um, please ask me something.
+#3_OFF04_02
+1|Oh, this is boring.
+#3_OFF05_01
+1|Detective, what are you trying to do?
+#3_OFF06_01
+1|I'd rather not look.
+#3_OFF06_02
+1|I said, let's stop this.
+#3_OFF06_03
+1|We'll run out of time.
+#3_OFF06_04
+1|It's the same as before.
+#3_OFF06_05
+1|Why not just look at the photos?
+#3_OFF06_06
+1|I don't think he's going to move.
+#3_OFF06_07
+1|Detective, that's cruel.
+#3_OFF06_08
+1|You'll be punished for that.
+#3_OFF07_01
+1|Um, is something suspicious?
+#3_OFF08_01
+1|Detective, I think we'd better come back later.
+#3_OFF08_02
+1|It's no use crying to me.
+#3_OFF08_03
+1|Aren't there other things you should be doing?
+#3_OFF09_01
+1|What are you doing, Detective?
+#3_OFF09_02
+1|Detective, shall we go and question people?
+#3_OFF12_06
+1|Nothing looks different here.
+#3_OFF12_07
+1|Detective, we should hear what everyone has to say.
+#3_OFF12_08
+1|What are you looking at, Detective?
+#3_OFF12_09
+1|Come on, let's go.
+#3_OFF99_07
+1|Hey, are you all right?
+2|Let's hurry.
+#4_OFF01_01
+1|Is something wrong?
+#4_OFF01_02
+1|I really hate that!
+#4_OFF02_01
+1|Um, please don't do that.
+#4_OFF02_02
+1|What are you doing?
+#4_OFF03_01
+1|Don't you have any questions?
+#4_OFF03_02
+1|Would you stop that?
+#4_OFF04_01
+1|Aren't you going to ask me anything?
+#4_OFF04_02
+1|I'm so bored.
+#4_OFF05_01
+1|Detective, I think you should leave it at that.
+#4_OFF06_01
+1|Come on, Detective, let's go.
+#4_OFF06_02
+1|Detective, don't you have anything else to do?
+#4_OFF06_03
+1|We'll run out of time.
+#4_OFF06_04
+1|Nothing's changed.
+#4_OFF06_05
+1|You should look at the photos instead.
+#4_OFF06_06
+1|I think you're getting desperate, Detective.
+#4_OFF06_07
+1|I give up on you!
+#4_OFF06_08
+1|I know how you feel, Detective, but it's no use.
+#4_OFF07_01
+1|Is something suspicious?
+#4_OFF08_01
+1|Detective, I think we'd better come back later.
+#4_OFF08_02
+1|What did you come here for, exactly?
+#4_OFF08_03
+1|I have been through it myself. "If only I'd done this," // or "Couldn't I have done something more?" / By the time you realize it, it's too late.
+#4_OFF09_01
+1|We'll run out of time.
+#4_OFF09_02
+1|Are you listening to me?
+#4_OFF99_07
+1|Oh, there's hardly any time left!
+#FB0073
+1|Yukino's the class representative, and she's a very serious girl.
+2|Amiko's really fun to talk to.
+3|Sanae's such a nice girl.
+4|We're all really good friends.
+5|We walked up from the back of the train, taking photos all the way...
+6|and in the lounge we took group photos, looked at the view and chatted.
+#FB0103
+1|I spoke to Mr. Usami, who was drinking in the lounge.
+2|He looked unwell, and said he'd go back to his room, but I was worried...
+3|so I left the lounge first, to fetch Dr. Ibuki, the school doctor, from the rear cars.
+4|When we went to Mr. Usami's room, only Mr. Nishikura was there. // He told us Mr. Usami hadn't come back.
+5|So Dr. Ibuki and I went back to the lounge...
+6|but Mr. Usami wasn't there either.
+#FB0120
+1|There was something I wanted to get, so I opened my suitcase, // and it looked as if someone had rummaged through it.
+2|Nothing was stolen, but it gave me the creeps.
+#FB0153
+1|Yuri and I... Oh, Yuri Etoh, she's my roommate.
+2|She's in the rear cars now and can't get back, / but I talked with her for a while.
+3|Then I went to the lounge by myself.
+4|I was looking at the view... It was a while after Amiko and the others came in, I think.
+5|It got noisy, so I came back to this room.
+6|Yuri was gone, so I was just sitting here alone...
+7|and then the corridor got noisy, so I went out to look.
+8|Sanae screamed right after that.
+#FB0199
+1|Oh, by everyone I mean Amiko Hongo...
+2|Sanae Doihara...
+3|and Chinatsu Morisawa.
+4|The four of us walked from the last car to the lounge at the front, taking photos on the way.
+5|We chatted and looked at the view for a while. // Then Amiko said she'd forgotten to take Mr. Takeuchi's photo, so we started back to the rear cars...
+6|but the door wouldn't open.
+#FB0254
+1|I'd been looking for you ever since I got on the train, Detective.
+2|Oh...
+3|I think I passed Mr. Usami outside the lounge.
+#FB0302
+1|I had a report that the lounge was crowded, so I came here to see how things were.
+2|I was looking for the counter attendant when Mr. Usami stopped me // and told me to bring mineral water to his room.
+3|A scheduled guide announcement was coming up, so I hurried to deliver it // and went straight on to the announcement room in the rear cars.
+4|When that was done, I came right back to the lounge.
+5|I had to return the tray.
+6|The connecting door stopped opening after that.
+7|I was in the crew room, just about to call the counter attendant...
+8|on the internal phone.
+#FB0333
+1|After I sent the students in the lounge away, I went back to Room 101.
+2|What?
+3|What was I doing?
+4|That's none of your business.
+5|After a while, Ms. Yoshikawa came to ask about Usami.
+6|But Usami didn't come back.
+7|So the last time I saw Usami was in the lounge.
+8|After that?
+9|Hm.
+10|I got curious and went to the lounge, too.
+11|I was there until the body was found.
+#FB0361
+1|Since before the train left Shanghai, / I had been reading in my room in the rear cars.
+2|Soon after we departed, Ms. Yoshikawa came to see me.
+3|She said Mr. Usami was drunk, so I took my medical bag // and went to Room 101 and the lounge, but he wasn't there.
+4|I was told he wasn't dead drunk...
+5|so I decided there was no need to look for him...
+6|and stayed in the lounge, watching the scenery with everyone.
+#FB0369
+1|The scene has to be preserved, so I haven't examined him closely, // but Mr. Usami has a single wound in the chest, / about 3 cm long and 0.5 cm wide.
+2|From its shape, he was stabbed with something sharp, / such as a fruit knife.
+3|It must have reached the heart, so death would have been almost instant.
+4|I borrowed Amiko's digital camera and took several photos.
+5|Please get them from Amiko and have a look.
+#FB0391
+1|I think it was... Tamiya.
+2|Yes, Kyoko Tamiya was holding it.
+#FB0397
+1|When we were in the lounge, the dishes and fruit on the counter fell down.
+#FB0403
+1|I mean, no one was behind the counter, so anyone could have stolen the knife.
+2|Mr. Nishikura and Ms. Yoshikawa were there, and Amiko, Sanae, Chinatsu...
+3|Oh, that's right.
+#FB0415
+1|The truth is, I overheard something.
+2|It was after school, the day before we left on the trip.
+3|I'd just found something I'd left in the chemistry room / when I heard angry voices from the prep room next door.
+4|Things like, "He'd be better off dead"...
+5|"I'll kill him"...
+6-7|"If I get the chance on this trip"...
+8|It came in snatches, so I couldn't hear it well, / but it was a woman's voice.
+9|I could tell she was about to come out...
+10|so I got scared and left the room.
+11|I never found out who it was.
+12|I felt I had to do something...
+13|but I couldn't tell anyone.
+#FB0466
+1|I guess lots of girls look up to a guy who's good at sports.
+2|It seems plenty of them gave him presents.
+3|Me? Hmm, he wasn't my type.
+4|He wasn't sensitive enough, or something.
+#FB0551
+1|I thought that Amiko, Sanae, Chinatsu and I, all four of us, / were in the lounge the whole time. // But now that I think about it, I'm not sure Chinatsu was with us all along.
+#FB0641
+1|It was when I took the mineral water to the room. / Mr. Usami seemed to have had quite a lot to drink. // When I told him he was in the wrong room, / for some reason he became terribly angry.
+#FB0723
+1|To be exact, it ended the night of the school festival.
+2|Out of nowhere, he told me we were through. I was dumbstruck.
+3|But I soon found out why.
+4|He was kissing another girl.
+5|So I really did think, "I'll kill him."
+6|And it's true I said that in the chemistry room before the trip.
+7|But it wasn't me.
+8|Too bad.
+#FB0734
+1|You know, Mayumi and Kyoko used to be best friends.
+2|But they fell out over Mr. Usami.
+3|Kyoko seems to think Mayumi hates her...
+4|but I don't think that's quite it.
+#FB0743
+1|Mayumi and I had been best friends since elementary school.
+2|But after that business with Mr. Usami, we stopped talking.
+3|I thought she was avoiding me.
+4|But that wasn't it.
+5|She was being careful not to make me feel bad.
+6|I've only realized it now.
+#FB0795
+1|She joined the basketball club. Kyoko is the captain.
+2|Kyoko gets good grades and she's thoughtful. Everyone looks up to her.
+3|Haruka only came to our school in high school. / Maybe that's why she couldn't open up to anyone...
+4|but Kyoko always talked to her, and just treated her as a friend.
+5|I think Haruka respects Kyoko. / I'd even say she admires her.
+#FB0823
+1|They told me the view from the lounge was lovely, / so I went along and had my photo taken.
+2|Then I wanted to take photos too, so I went back to my room to get my camera.
+3|And then...
+#FB0829
+1|It was about a week ago.
+2|I was so flustered, I didn't give him an answer then.
+3|I didn't know what to do.
+4|So I confided in Haruka Sano.
+5|And Haruka got angry.
+6|"Don't you ever go out with him.
+7|Don't believe a word that teacher says."
+8|She had such a scary look on her face.
+9|I didn't understand why Haruka would say that.
+#FB0988
+1|When Sanae asked me about it, I got angry too. / I told her not to, that she'd only regret it.
+2|Usami once drove a student he was dating to suicide.
+3|I heard it from my big sister, who was in the same year as her.
+4|The girl who killed herself was called Sayo.
+#FB1014
+1|Sayo and I were really close.
+2|She was so kind, and she always took good care of me.
+3|But when I was in sixth grade, I came home one day // and the doctor was there, and he said it was too late.
+4|At the end, Sayo squeezed my hand and said...
+5|"Ami, grow up to be a lovely bride, okay?"
